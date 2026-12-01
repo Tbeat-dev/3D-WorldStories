@@ -1,0 +1,93 @@
+{
+  "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/impact_sphere.gdshader",
+  "blending": "additive",
+  "render_modes": [
+    "unshaded",
+    "blend_add",
+    "cull_disabled"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0, 0.8, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "emission_mult",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "bool",
+      "name": "alpha_as_factor",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "animation_factor",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "scroll",
+      "hint_or_default": "= vec2(0.2)"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "noise_displacement",
+      "hint_or_default": "= 0.2"
+    },
+    {
+      "type": "float",
+      "name": "displacement",
+      "hint_or_default": "= 0.2"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.AdditiveBlending",
+    "side": "THREE.DoubleSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "emission_mult",
+      "alpha_as_factor",
+      "animation_factor",
+      "noise_texture",
+      "scroll",
+      "edge_hardness",
+      "edge_position",
+      "noise_displacement",
+      "displacement"
+    ]
+  }
+}

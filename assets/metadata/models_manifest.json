@@ -1,0 +1,4122 @@
+{
+  "characters": [
+    {
+      "name": "Barbarian",
+      "path": "models/characters/Barbarian.glb",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Characters/gltf/Barbarian.glb",
+      "meshes": 7,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Knight",
+      "path": "models/characters/Knight.glb",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Characters/gltf/Knight.glb",
+      "meshes": 9,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Mage",
+      "path": "models/characters/Mage.glb",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Characters/gltf/Mage.glb",
+      "meshes": 8,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Ranger",
+      "path": "models/characters/Ranger.glb",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Characters/gltf/Ranger.glb",
+      "meshes": 8,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Rogue",
+      "path": "models/characters/Rogue.glb",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Characters/gltf/Rogue.glb",
+      "meshes": 7,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Rogue_Hooded",
+      "path": "models/characters/Rogue_Hooded.glb",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Characters/gltf/Rogue_Hooded.glb",
+      "meshes": 8,
+      "skins": 1,
+      "license": "CC0-1.0"
+    }
+  ],
+  "enemies": [
+    {
+      "name": "Skeleton_Mage",
+      "path": "models/enemies/Skeleton_Mage.glb",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/characters/gltf/Skeleton_Mage.glb",
+      "meshes": 9,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Skeleton_Minion",
+      "path": "models/enemies/Skeleton_Minion.glb",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/characters/gltf/Skeleton_Minion.glb",
+      "meshes": 9,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Skeleton_Rogue",
+      "path": "models/enemies/Skeleton_Rogue.glb",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/characters/gltf/Skeleton_Rogue.glb",
+      "meshes": 10,
+      "skins": 1,
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Skeleton_Warrior",
+      "path": "models/enemies/Skeleton_Warrior.glb",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/characters/gltf/Skeleton_Warrior.glb",
+      "meshes": 10,
+      "skins": 1,
+      "license": "CC0-1.0"
+    }
+  ],
+  "environment": [
+    {
+      "name": "Bush_Common",
+      "path": "models/environment/Bush_Common.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Bush_Common.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Bush_Common_Flowers",
+      "path": "models/environment/Bush_Common_Flowers.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Bush_Common_Flowers.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Clover_1",
+      "path": "models/environment/Clover_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Clover_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Clover_2",
+      "path": "models/environment/Clover_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Clover_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "CommonTree_1",
+      "path": "models/environment/CommonTree_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/CommonTree_1.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "CommonTree_2",
+      "path": "models/environment/CommonTree_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/CommonTree_2.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "CommonTree_3",
+      "path": "models/environment/CommonTree_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/CommonTree_3.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "CommonTree_4",
+      "path": "models/environment/CommonTree_4.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/CommonTree_4.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "CommonTree_5",
+      "path": "models/environment/CommonTree_5.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/CommonTree_5.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "DeadTree_1",
+      "path": "models/environment/DeadTree_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/DeadTree_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "DeadTree_2",
+      "path": "models/environment/DeadTree_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/DeadTree_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "DeadTree_3",
+      "path": "models/environment/DeadTree_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/DeadTree_3.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "DeadTree_4",
+      "path": "models/environment/DeadTree_4.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/DeadTree_4.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "DeadTree_5",
+      "path": "models/environment/DeadTree_5.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/DeadTree_5.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Fern_1",
+      "path": "models/environment/Fern_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Fern_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Flower_3_Group",
+      "path": "models/environment/Flower_3_Group.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Flower_3_Group.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Flower_3_Single",
+      "path": "models/environment/Flower_3_Single.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Flower_3_Single.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Flower_4_Group",
+      "path": "models/environment/Flower_4_Group.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Flower_4_Group.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Flower_4_Single",
+      "path": "models/environment/Flower_4_Single.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Flower_4_Single.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Grass_Common_Short",
+      "path": "models/environment/Grass_Common_Short.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Grass_Common_Short.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Grass_Common_Tall",
+      "path": "models/environment/Grass_Common_Tall.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Grass_Common_Tall.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Grass_Wispy_Short",
+      "path": "models/environment/Grass_Wispy_Short.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Grass_Wispy_Short.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Grass_Wispy_Tall",
+      "path": "models/environment/Grass_Wispy_Tall.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Grass_Wispy_Tall.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Mushroom_Common",
+      "path": "models/environment/Mushroom_Common.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Mushroom_Common.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Mushroom_Laetiporus",
+      "path": "models/environment/Mushroom_Laetiporus.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Mushroom_Laetiporus.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Round_1",
+      "path": "models/environment/Pebble_Round_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Round_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Round_2",
+      "path": "models/environment/Pebble_Round_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Round_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Round_3",
+      "path": "models/environment/Pebble_Round_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Round_3.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Round_4",
+      "path": "models/environment/Pebble_Round_4.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Round_4.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Round_5",
+      "path": "models/environment/Pebble_Round_5.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Round_5.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Square_1",
+      "path": "models/environment/Pebble_Square_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Square_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Square_2",
+      "path": "models/environment/Pebble_Square_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Square_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Square_3",
+      "path": "models/environment/Pebble_Square_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Square_3.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Square_4",
+      "path": "models/environment/Pebble_Square_4.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Square_4.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Square_5",
+      "path": "models/environment/Pebble_Square_5.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Square_5.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pebble_Square_6",
+      "path": "models/environment/Pebble_Square_6.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pebble_Square_6.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Petal_1",
+      "path": "models/environment/Petal_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Petal_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Petal_2",
+      "path": "models/environment/Petal_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Petal_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Petal_3",
+      "path": "models/environment/Petal_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Petal_3.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Petal_4",
+      "path": "models/environment/Petal_4.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Petal_4.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Petal_5",
+      "path": "models/environment/Petal_5.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Petal_5.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pine_1",
+      "path": "models/environment/Pine_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pine_1.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pine_2",
+      "path": "models/environment/Pine_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pine_2.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pine_3",
+      "path": "models/environment/Pine_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pine_3.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pine_4",
+      "path": "models/environment/Pine_4.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pine_4.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Pine_5",
+      "path": "models/environment/Pine_5.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Pine_5.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Plant_1",
+      "path": "models/environment/Plant_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Plant_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Plant_1_Big",
+      "path": "models/environment/Plant_1_Big.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Plant_1_Big.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Plant_7",
+      "path": "models/environment/Plant_7.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Plant_7.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Plant_7_Big",
+      "path": "models/environment/Plant_7_Big.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Plant_7_Big.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Rock_Medium_1",
+      "path": "models/environment/Rock_Medium_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Rock_Medium_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Rock_Medium_2",
+      "path": "models/environment/Rock_Medium_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Rock_Medium_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "Rock_Medium_3",
+      "path": "models/environment/Rock_Medium_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/Rock_Medium_3.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Round_Small_1",
+      "path": "models/environment/RockPath_Round_Small_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Round_Small_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Round_Small_2",
+      "path": "models/environment/RockPath_Round_Small_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Round_Small_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Round_Small_3",
+      "path": "models/environment/RockPath_Round_Small_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Round_Small_3.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Round_Thin",
+      "path": "models/environment/RockPath_Round_Thin.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Round_Thin.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Round_Wide",
+      "path": "models/environment/RockPath_Round_Wide.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Round_Wide.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Square_Small_1",
+      "path": "models/environment/RockPath_Square_Small_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Square_Small_1.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Square_Small_2",
+      "path": "models/environment/RockPath_Square_Small_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Square_Small_2.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Square_Small_3",
+      "path": "models/environment/RockPath_Square_Small_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Square_Small_3.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Square_Thin",
+      "path": "models/environment/RockPath_Square_Thin.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Square_Thin.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "RockPath_Square_Wide",
+      "path": "models/environment/RockPath_Square_Wide.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/RockPath_Square_Wide.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "TwistedTree_1",
+      "path": "models/environment/TwistedTree_1.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/TwistedTree_1.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "TwistedTree_2",
+      "path": "models/environment/TwistedTree_2.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/TwistedTree_2.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "TwistedTree_3",
+      "path": "models/environment/TwistedTree_3.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/TwistedTree_3.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "TwistedTree_4",
+      "path": "models/environment/TwistedTree_4.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/TwistedTree_4.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    },
+    {
+      "name": "TwistedTree_5",
+      "path": "models/environment/TwistedTree_5.gltf",
+      "source_path": "Enviroment/Stylized Nature MegaKit[Standard] (1)/glTF/TwistedTree_5.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "stylized_nature"
+    }
+  ],
+  "props": [
+    {
+      "name": "banner_blue",
+      "path": "models/props/dungeon/banner_blue.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_blue.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_brown",
+      "path": "models/props/dungeon/banner_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_green",
+      "path": "models/props/dungeon/banner_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternA_blue",
+      "path": "models/props/dungeon/banner_patternA_blue.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternA_blue.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternA_brown",
+      "path": "models/props/dungeon/banner_patternA_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternA_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternA_green",
+      "path": "models/props/dungeon/banner_patternA_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternA_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternA_red",
+      "path": "models/props/dungeon/banner_patternA_red.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternA_red.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternA_white",
+      "path": "models/props/dungeon/banner_patternA_white.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternA_white.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternA_yellow",
+      "path": "models/props/dungeon/banner_patternA_yellow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternA_yellow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternB_blue",
+      "path": "models/props/dungeon/banner_patternB_blue.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternB_blue.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternB_brown",
+      "path": "models/props/dungeon/banner_patternB_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternB_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternB_green",
+      "path": "models/props/dungeon/banner_patternB_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternB_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternB_red",
+      "path": "models/props/dungeon/banner_patternB_red.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternB_red.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternB_white",
+      "path": "models/props/dungeon/banner_patternB_white.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternB_white.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternB_yellow",
+      "path": "models/props/dungeon/banner_patternB_yellow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternB_yellow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternC_blue",
+      "path": "models/props/dungeon/banner_patternC_blue.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternC_blue.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternC_brown",
+      "path": "models/props/dungeon/banner_patternC_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternC_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternC_green",
+      "path": "models/props/dungeon/banner_patternC_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternC_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternC_red",
+      "path": "models/props/dungeon/banner_patternC_red.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternC_red.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternC_white",
+      "path": "models/props/dungeon/banner_patternC_white.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternC_white.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_patternC_yellow",
+      "path": "models/props/dungeon/banner_patternC_yellow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_patternC_yellow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_red",
+      "path": "models/props/dungeon/banner_red.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_red.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_shield_blue",
+      "path": "models/props/dungeon/banner_shield_blue.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_shield_blue.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_shield_brown",
+      "path": "models/props/dungeon/banner_shield_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_shield_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_shield_green",
+      "path": "models/props/dungeon/banner_shield_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_shield_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_shield_red",
+      "path": "models/props/dungeon/banner_shield_red.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_shield_red.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_shield_white",
+      "path": "models/props/dungeon/banner_shield_white.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_shield_white.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_shield_yellow",
+      "path": "models/props/dungeon/banner_shield_yellow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_shield_yellow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_thin_blue",
+      "path": "models/props/dungeon/banner_thin_blue.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_thin_blue.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_thin_brown",
+      "path": "models/props/dungeon/banner_thin_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_thin_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_thin_green",
+      "path": "models/props/dungeon/banner_thin_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_thin_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_thin_red",
+      "path": "models/props/dungeon/banner_thin_red.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_thin_red.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_thin_white",
+      "path": "models/props/dungeon/banner_thin_white.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_thin_white.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_thin_yellow",
+      "path": "models/props/dungeon/banner_thin_yellow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_thin_yellow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_triple_blue",
+      "path": "models/props/dungeon/banner_triple_blue.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_triple_blue.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_triple_brown",
+      "path": "models/props/dungeon/banner_triple_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_triple_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_triple_green",
+      "path": "models/props/dungeon/banner_triple_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_triple_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_triple_red",
+      "path": "models/props/dungeon/banner_triple_red.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_triple_red.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_triple_white",
+      "path": "models/props/dungeon/banner_triple_white.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_triple_white.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_triple_yellow",
+      "path": "models/props/dungeon/banner_triple_yellow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_triple_yellow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_white",
+      "path": "models/props/dungeon/banner_white.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_white.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "banner_yellow",
+      "path": "models/props/dungeon/banner_yellow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/banner_yellow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrel_large",
+      "path": "models/props/dungeon/barrel_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrel_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrel_large_decorated",
+      "path": "models/props/dungeon/barrel_large_decorated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrel_large_decorated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrel_small",
+      "path": "models/props/dungeon/barrel_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrel_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrel_small_stack",
+      "path": "models/props/dungeon/barrel_small_stack.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrel_small_stack.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrier",
+      "path": "models/props/dungeon/barrier.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrier.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrier_colum_half",
+      "path": "models/props/dungeon/barrier_colum_half.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrier_colum_half.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrier_column",
+      "path": "models/props/dungeon/barrier_column.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrier_column.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrier_corner",
+      "path": "models/props/dungeon/barrier_corner.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrier_corner.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "barrier_half",
+      "path": "models/props/dungeon/barrier_half.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/barrier_half.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bed_decorated",
+      "path": "models/props/dungeon/bed_decorated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bed_decorated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bed_floor",
+      "path": "models/props/dungeon/bed_floor.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bed_floor.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bed_frame",
+      "path": "models/props/dungeon/bed_frame.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bed_frame.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_A_brown",
+      "path": "models/props/dungeon/bottle_A_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_A_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_A_green",
+      "path": "models/props/dungeon/bottle_A_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_A_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_A_labeled_brown",
+      "path": "models/props/dungeon/bottle_A_labeled_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_A_labeled_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_A_labeled_green",
+      "path": "models/props/dungeon/bottle_A_labeled_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_A_labeled_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_B_brown",
+      "path": "models/props/dungeon/bottle_B_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_B_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_B_green",
+      "path": "models/props/dungeon/bottle_B_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_B_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_C_brown",
+      "path": "models/props/dungeon/bottle_C_brown.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_C_brown.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "bottle_C_green",
+      "path": "models/props/dungeon/bottle_C_green.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/bottle_C_green.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "box_large",
+      "path": "models/props/dungeon/box_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/box_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "box_small",
+      "path": "models/props/dungeon/box_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/box_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "box_small_decorated",
+      "path": "models/props/dungeon/box_small_decorated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/box_small_decorated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "box_stacked",
+      "path": "models/props/dungeon/box_stacked.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/box_stacked.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "candle",
+      "path": "models/props/dungeon/candle.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/candle.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "candle_lit",
+      "path": "models/props/dungeon/candle_lit.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/candle_lit.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "candle_melted",
+      "path": "models/props/dungeon/candle_melted.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/candle_melted.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "candle_thin",
+      "path": "models/props/dungeon/candle_thin.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/candle_thin.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "candle_thin_lit",
+      "path": "models/props/dungeon/candle_thin_lit.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/candle_thin_lit.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "candle_triple",
+      "path": "models/props/dungeon/candle_triple.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/candle_triple.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "ceiling_tile",
+      "path": "models/props/dungeon/ceiling_tile.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/ceiling_tile.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "chair",
+      "path": "models/props/dungeon/chair.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/chair.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "chest",
+      "path": "models/props/dungeon/chest.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/chest.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "chest_gold",
+      "path": "models/props/dungeon/chest_gold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/chest_gold.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "coin",
+      "path": "models/props/dungeon/coin.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/coin.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "coin_stack_large",
+      "path": "models/props/dungeon/coin_stack_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/coin_stack_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "coin_stack_medium",
+      "path": "models/props/dungeon/coin_stack_medium.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/coin_stack_medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "coin_stack_small",
+      "path": "models/props/dungeon/coin_stack_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/coin_stack_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "column",
+      "path": "models/props/dungeon/column.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/column.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "crates_stacked",
+      "path": "models/props/dungeon/crates_stacked.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/crates_stacked.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_large",
+      "path": "models/props/dungeon/floor_dirt_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_large_rocky",
+      "path": "models/props/dungeon/floor_dirt_large_rocky.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_large_rocky.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_small_A",
+      "path": "models/props/dungeon/floor_dirt_small_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_small_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_small_B",
+      "path": "models/props/dungeon/floor_dirt_small_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_small_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_small_C",
+      "path": "models/props/dungeon/floor_dirt_small_C.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_small_C.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_small_corner",
+      "path": "models/props/dungeon/floor_dirt_small_corner.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_small_corner.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_small_D",
+      "path": "models/props/dungeon/floor_dirt_small_D.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_small_D.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_dirt_small_weeds",
+      "path": "models/props/dungeon/floor_dirt_small_weeds.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_dirt_small_weeds.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_foundation_allsides",
+      "path": "models/props/dungeon/floor_foundation_allsides.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_foundation_allsides.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_foundation_corner",
+      "path": "models/props/dungeon/floor_foundation_corner.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_foundation_corner.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_foundation_diagonal_corner",
+      "path": "models/props/dungeon/floor_foundation_diagonal_corner.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_foundation_diagonal_corner.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_foundation_front",
+      "path": "models/props/dungeon/floor_foundation_front.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_foundation_front.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_foundation_front_and_back",
+      "path": "models/props/dungeon/floor_foundation_front_and_back.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_foundation_front_and_back.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_foundation_front_and_sides",
+      "path": "models/props/dungeon/floor_foundation_front_and_sides.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_foundation_front_and_sides.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_big_grate",
+      "path": "models/props/dungeon/floor_tile_big_grate.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_big_grate.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_big_grate_open",
+      "path": "models/props/dungeon/floor_tile_big_grate_open.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_big_grate_open.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_big_spikes",
+      "path": "models/props/dungeon/floor_tile_big_spikes.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_big_spikes.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_extralarge_grates",
+      "path": "models/props/dungeon/floor_tile_extralarge_grates.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_extralarge_grates.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_extralarge_grates_open",
+      "path": "models/props/dungeon/floor_tile_extralarge_grates_open.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_extralarge_grates_open.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_grate",
+      "path": "models/props/dungeon/floor_tile_grate.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_grate.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_grate_open",
+      "path": "models/props/dungeon/floor_tile_grate_open.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_grate_open.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_large",
+      "path": "models/props/dungeon/floor_tile_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_large_rocks",
+      "path": "models/props/dungeon/floor_tile_large_rocks.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_large_rocks.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_small",
+      "path": "models/props/dungeon/floor_tile_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_small_broken_A",
+      "path": "models/props/dungeon/floor_tile_small_broken_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_small_broken_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_small_broken_B",
+      "path": "models/props/dungeon/floor_tile_small_broken_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_small_broken_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_small_corner",
+      "path": "models/props/dungeon/floor_tile_small_corner.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_small_corner.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_small_decorated",
+      "path": "models/props/dungeon/floor_tile_small_decorated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_small_decorated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_small_weeds_A",
+      "path": "models/props/dungeon/floor_tile_small_weeds_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_small_weeds_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_tile_small_weeds_B",
+      "path": "models/props/dungeon/floor_tile_small_weeds_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_tile_small_weeds_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_wood_large",
+      "path": "models/props/dungeon/floor_wood_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_wood_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_wood_large_dark",
+      "path": "models/props/dungeon/floor_wood_large_dark.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_wood_large_dark.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_wood_small",
+      "path": "models/props/dungeon/floor_wood_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_wood_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "floor_wood_small_dark",
+      "path": "models/props/dungeon/floor_wood_small_dark.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/floor_wood_small_dark.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "keg",
+      "path": "models/props/dungeon/keg.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/keg.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "keg_decorated",
+      "path": "models/props/dungeon/keg_decorated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/keg_decorated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "key",
+      "path": "models/props/dungeon/key.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/key.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "keyring",
+      "path": "models/props/dungeon/keyring.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/keyring.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "keyring_hanging",
+      "path": "models/props/dungeon/keyring_hanging.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/keyring_hanging.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "pillar",
+      "path": "models/props/dungeon/pillar.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/pillar.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "pillar_decorated",
+      "path": "models/props/dungeon/pillar_decorated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/pillar_decorated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "plate",
+      "path": "models/props/dungeon/plate.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/plate.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "plate_food_A",
+      "path": "models/props/dungeon/plate_food_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/plate_food_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "plate_food_B",
+      "path": "models/props/dungeon/plate_food_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/plate_food_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "plate_small",
+      "path": "models/props/dungeon/plate_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/plate_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "plate_stack",
+      "path": "models/props/dungeon/plate_stack.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/plate_stack.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "rubble_half",
+      "path": "models/props/dungeon/rubble_half.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/rubble_half.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "rubble_large",
+      "path": "models/props/dungeon/rubble_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/rubble_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "shelf_large",
+      "path": "models/props/dungeon/shelf_large.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/shelf_large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "shelf_small",
+      "path": "models/props/dungeon/shelf_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/shelf_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "shelf_small_candles",
+      "path": "models/props/dungeon/shelf_small_candles.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/shelf_small_candles.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "shelves",
+      "path": "models/props/dungeon/shelves.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/shelves.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs",
+      "path": "models/props/dungeon/stairs.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_long",
+      "path": "models/props/dungeon/stairs_long.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_long.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_long_modular_center",
+      "path": "models/props/dungeon/stairs_long_modular_center.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_long_modular_center.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_long_modular_left",
+      "path": "models/props/dungeon/stairs_long_modular_left.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_long_modular_left.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_long_modular_right",
+      "path": "models/props/dungeon/stairs_long_modular_right.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_long_modular_right.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_modular_center",
+      "path": "models/props/dungeon/stairs_modular_center.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_modular_center.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_modular_left",
+      "path": "models/props/dungeon/stairs_modular_left.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_modular_left.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_modular_right",
+      "path": "models/props/dungeon/stairs_modular_right.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_modular_right.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_narrow",
+      "path": "models/props/dungeon/stairs_narrow.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_narrow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_wall_left",
+      "path": "models/props/dungeon/stairs_wall_left.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_wall_left.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_wall_right",
+      "path": "models/props/dungeon/stairs_wall_right.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_wall_right.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_walled",
+      "path": "models/props/dungeon/stairs_walled.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_walled.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_wide",
+      "path": "models/props/dungeon/stairs_wide.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_wide.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_wood",
+      "path": "models/props/dungeon/stairs_wood.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_wood.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stairs_wood_decorated",
+      "path": "models/props/dungeon/stairs_wood_decorated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stairs_wood_decorated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "stool",
+      "path": "models/props/dungeon/stool.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/stool.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "sword_shield",
+      "path": "models/props/dungeon/sword_shield.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/sword_shield.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "sword_shield_broken",
+      "path": "models/props/dungeon/sword_shield_broken.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/sword_shield_broken.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "sword_shield_gold",
+      "path": "models/props/dungeon/sword_shield_gold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/sword_shield_gold.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_long",
+      "path": "models/props/dungeon/table_long.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_long.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_long_broken",
+      "path": "models/props/dungeon/table_long_broken.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_long_broken.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_long_decorated_A",
+      "path": "models/props/dungeon/table_long_decorated_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_long_decorated_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_long_decorated_C",
+      "path": "models/props/dungeon/table_long_decorated_C.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_long_decorated_C.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_long_tablecloth",
+      "path": "models/props/dungeon/table_long_tablecloth.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_long_tablecloth.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_long_tablecloth_decorated_A",
+      "path": "models/props/dungeon/table_long_tablecloth_decorated_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_long_tablecloth_decorated_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_medium",
+      "path": "models/props/dungeon/table_medium.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_medium_broken",
+      "path": "models/props/dungeon/table_medium_broken.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_medium_broken.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_medium_decorated_A",
+      "path": "models/props/dungeon/table_medium_decorated_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_medium_decorated_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_medium_tablecloth",
+      "path": "models/props/dungeon/table_medium_tablecloth.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_medium_tablecloth.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_medium_tablecloth_decorated_B",
+      "path": "models/props/dungeon/table_medium_tablecloth_decorated_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_medium_tablecloth_decorated_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_small",
+      "path": "models/props/dungeon/table_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_small_decorated_A",
+      "path": "models/props/dungeon/table_small_decorated_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_small_decorated_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "table_small_decorated_B",
+      "path": "models/props/dungeon/table_small_decorated_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/table_small_decorated_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "torch",
+      "path": "models/props/dungeon/torch.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/torch.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "torch_lit",
+      "path": "models/props/dungeon/torch_lit.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/torch_lit.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "torch_mounted",
+      "path": "models/props/dungeon/torch_mounted.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/torch_mounted.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_large_A",
+      "path": "models/props/dungeon/trunk_large_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_large_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_large_B",
+      "path": "models/props/dungeon/trunk_large_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_large_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_large_C",
+      "path": "models/props/dungeon/trunk_large_C.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_large_C.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_medium_A",
+      "path": "models/props/dungeon/trunk_medium_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_medium_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_medium_B",
+      "path": "models/props/dungeon/trunk_medium_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_medium_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_medium_C",
+      "path": "models/props/dungeon/trunk_medium_C.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_medium_C.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_small_A",
+      "path": "models/props/dungeon/trunk_small_A.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_small_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_small_B",
+      "path": "models/props/dungeon/trunk_small_B.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_small_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "trunk_small_C",
+      "path": "models/props/dungeon/trunk_small_C.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/trunk_small_C.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall",
+      "path": "models/props/dungeon/wall.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_arched",
+      "path": "models/props/dungeon/wall_arched.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_arched.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_archedwindow_gated",
+      "path": "models/props/dungeon/wall_archedwindow_gated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_archedwindow_gated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_archedwindow_gated_scaffold",
+      "path": "models/props/dungeon/wall_archedwindow_gated_scaffold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_archedwindow_gated_scaffold.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_archedwindow_open",
+      "path": "models/props/dungeon/wall_archedwindow_open.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_archedwindow_open.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_broken",
+      "path": "models/props/dungeon/wall_broken.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_broken.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_corner",
+      "path": "models/props/dungeon/wall_corner.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_corner.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_corner_gated",
+      "path": "models/props/dungeon/wall_corner_gated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_corner_gated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_corner_scaffold",
+      "path": "models/props/dungeon/wall_corner_scaffold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_corner_scaffold.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_corner_small",
+      "path": "models/props/dungeon/wall_corner_small.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_corner_small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_cracked",
+      "path": "models/props/dungeon/wall_cracked.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_cracked.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_crossing",
+      "path": "models/props/dungeon/wall_crossing.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_crossing.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_doorway",
+      "path": "models/props/dungeon/wall_doorway.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_doorway.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_doorway_scaffold",
+      "path": "models/props/dungeon/wall_doorway_scaffold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_doorway_scaffold.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_doorway_sides",
+      "path": "models/props/dungeon/wall_doorway_sides.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_doorway_sides.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_doorway_Tsplit",
+      "path": "models/props/dungeon/wall_doorway_Tsplit.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_doorway_Tsplit.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_endcap",
+      "path": "models/props/dungeon/wall_endcap.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_endcap.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_gated",
+      "path": "models/props/dungeon/wall_gated.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_gated.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_half",
+      "path": "models/props/dungeon/wall_half.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_half.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_half_endcap",
+      "path": "models/props/dungeon/wall_half_endcap.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_half_endcap.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_half_endcap_sloped",
+      "path": "models/props/dungeon/wall_half_endcap_sloped.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_half_endcap_sloped.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_open_scaffold",
+      "path": "models/props/dungeon/wall_open_scaffold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_open_scaffold.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_pillar",
+      "path": "models/props/dungeon/wall_pillar.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_pillar.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_scaffold",
+      "path": "models/props/dungeon/wall_scaffold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_scaffold.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_shelves",
+      "path": "models/props/dungeon/wall_shelves.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_shelves.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_sloped",
+      "path": "models/props/dungeon/wall_sloped.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_sloped.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_Tsplit",
+      "path": "models/props/dungeon/wall_Tsplit.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_Tsplit.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_Tsplit_sloped",
+      "path": "models/props/dungeon/wall_Tsplit_sloped.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_Tsplit_sloped.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_window_closed",
+      "path": "models/props/dungeon/wall_window_closed.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_window_closed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_window_closed_scaffold",
+      "path": "models/props/dungeon/wall_window_closed_scaffold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_window_closed_scaffold.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_window_open",
+      "path": "models/props/dungeon/wall_window_open.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_window_open.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "wall_window_open_scaffold",
+      "path": "models/props/dungeon/wall_window_open_scaffold.gltf",
+      "source_path": "resource/KayKit_Dungeon_Pack_1.1_FREE/KayKit_Dungeon_Pack_1.1_FREE/Assets/gltf/wall_window_open_scaffold.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_dungeon"
+    },
+    {
+      "name": "Copper_Bar",
+      "path": "models/props/resource_bits/Copper_Bar.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Bar.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Bars",
+      "path": "models/props/resource_bits/Copper_Bars.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Bars.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Bars_Stack_Large",
+      "path": "models/props/resource_bits/Copper_Bars_Stack_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Bars_Stack_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Bars_Stack_Medium",
+      "path": "models/props/resource_bits/Copper_Bars_Stack_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Bars_Stack_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Bars_Stack_Small",
+      "path": "models/props/resource_bits/Copper_Bars_Stack_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Bars_Stack_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Nugget_Large",
+      "path": "models/props/resource_bits/Copper_Nugget_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Nugget_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Nugget_Medium",
+      "path": "models/props/resource_bits/Copper_Nugget_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Nugget_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Nugget_Small",
+      "path": "models/props/resource_bits/Copper_Nugget_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Nugget_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Copper_Nuggets",
+      "path": "models/props/resource_bits/Copper_Nuggets.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Copper_Nuggets.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_A_Barrel",
+      "path": "models/props/resource_bits/Fuel_A_Barrel.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_A_Barrel.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_A_Barrel_Dirty",
+      "path": "models/props/resource_bits/Fuel_A_Barrel_Dirty.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_A_Barrel_Dirty.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_A_Barrels",
+      "path": "models/props/resource_bits/Fuel_A_Barrels.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_A_Barrels.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_A_Jerrycan",
+      "path": "models/props/resource_bits/Fuel_A_Jerrycan.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_A_Jerrycan.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_B_Barrel",
+      "path": "models/props/resource_bits/Fuel_B_Barrel.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_B_Barrel.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_B_Barrel_Dirty",
+      "path": "models/props/resource_bits/Fuel_B_Barrel_Dirty.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_B_Barrel_Dirty.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_B_Barrels",
+      "path": "models/props/resource_bits/Fuel_B_Barrels.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_B_Barrels.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_B_Jerrycan",
+      "path": "models/props/resource_bits/Fuel_B_Jerrycan.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_B_Jerrycan.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_C_Barrel",
+      "path": "models/props/resource_bits/Fuel_C_Barrel.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_C_Barrel.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_C_Barrel_Dirty",
+      "path": "models/props/resource_bits/Fuel_C_Barrel_Dirty.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_C_Barrel_Dirty.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_C_Barrels",
+      "path": "models/props/resource_bits/Fuel_C_Barrels.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_C_Barrels.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Fuel_C_Jerrycan",
+      "path": "models/props/resource_bits/Fuel_C_Jerrycan.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Fuel_C_Jerrycan.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Bar",
+      "path": "models/props/resource_bits/Gold_Bar.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Bar.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Bars",
+      "path": "models/props/resource_bits/Gold_Bars.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Bars.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Bars_Stack_Large",
+      "path": "models/props/resource_bits/Gold_Bars_Stack_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Bars_Stack_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Bars_Stack_Medium",
+      "path": "models/props/resource_bits/Gold_Bars_Stack_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Bars_Stack_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Bars_Stack_Small",
+      "path": "models/props/resource_bits/Gold_Bars_Stack_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Bars_Stack_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Nugget_Large",
+      "path": "models/props/resource_bits/Gold_Nugget_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Nugget_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Nugget_Medium",
+      "path": "models/props/resource_bits/Gold_Nugget_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Nugget_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Nugget_Small",
+      "path": "models/props/resource_bits/Gold_Nugget_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Nugget_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Gold_Nuggets",
+      "path": "models/props/resource_bits/Gold_Nuggets.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Nuggets.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Bar",
+      "path": "models/props/resource_bits/Iron_Bar.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Bar.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Bars",
+      "path": "models/props/resource_bits/Iron_Bars.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Bars.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Bars_Stack_Large",
+      "path": "models/props/resource_bits/Iron_Bars_Stack_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Bars_Stack_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Bars_Stack_Medium",
+      "path": "models/props/resource_bits/Iron_Bars_Stack_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Bars_Stack_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Bars_Stack_Small",
+      "path": "models/props/resource_bits/Iron_Bars_Stack_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Bars_Stack_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Nugget_Large",
+      "path": "models/props/resource_bits/Iron_Nugget_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Nugget_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Nugget_Medium",
+      "path": "models/props/resource_bits/Iron_Nugget_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Nugget_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Nugget_Small",
+      "path": "models/props/resource_bits/Iron_Nugget_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Nugget_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Iron_Nuggets",
+      "path": "models/props/resource_bits/Iron_Nuggets.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Iron_Nuggets.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Pallet_Wood",
+      "path": "models/props/resource_bits/Pallet_Wood.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Pallet_Wood.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Pallet_Wood_Covered_A",
+      "path": "models/props/resource_bits/Pallet_Wood_Covered_A.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Pallet_Wood_Covered_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Pallet_Wood_Covered_B",
+      "path": "models/props/resource_bits/Pallet_Wood_Covered_B.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Pallet_Wood_Covered_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Parts_Cog",
+      "path": "models/props/resource_bits/Parts_Cog.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Parts_Cog.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Parts_Pile_Large",
+      "path": "models/props/resource_bits/Parts_Pile_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Parts_Pile_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Parts_Pile_Medium",
+      "path": "models/props/resource_bits/Parts_Pile_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Parts_Pile_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Parts_Pile_Small",
+      "path": "models/props/resource_bits/Parts_Pile_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Parts_Pile_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Bar",
+      "path": "models/props/resource_bits/Silver_Bar.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Bar.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Bars",
+      "path": "models/props/resource_bits/Silver_Bars.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Bars.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Bars_Stack_Large",
+      "path": "models/props/resource_bits/Silver_Bars_Stack_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Bars_Stack_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Bars_Stack_Medium",
+      "path": "models/props/resource_bits/Silver_Bars_Stack_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Bars_Stack_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Bars_Stack_Small",
+      "path": "models/props/resource_bits/Silver_Bars_Stack_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Bars_Stack_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Nugget_Large",
+      "path": "models/props/resource_bits/Silver_Nugget_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Nugget_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Nugget_Medium",
+      "path": "models/props/resource_bits/Silver_Nugget_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Nugget_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Nugget_Small",
+      "path": "models/props/resource_bits/Silver_Nugget_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Nugget_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Silver_Nuggets",
+      "path": "models/props/resource_bits/Silver_Nuggets.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Silver_Nuggets.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Stone_Brick",
+      "path": "models/props/resource_bits/Stone_Brick.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Stone_Brick.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Stone_Bricks_Stack_Large",
+      "path": "models/props/resource_bits/Stone_Bricks_Stack_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Stone_Bricks_Stack_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Stone_Bricks_Stack_Medium",
+      "path": "models/props/resource_bits/Stone_Bricks_Stack_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Stone_Bricks_Stack_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Stone_Bricks_Stack_Small",
+      "path": "models/props/resource_bits/Stone_Bricks_Stack_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Stone_Bricks_Stack_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Stone_Chunks_Large",
+      "path": "models/props/resource_bits/Stone_Chunks_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Stone_Chunks_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Stone_Chunks_Small",
+      "path": "models/props/resource_bits/Stone_Chunks_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Stone_Chunks_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Textiles_A",
+      "path": "models/props/resource_bits/Textiles_A.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Textiles_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Textiles_B",
+      "path": "models/props/resource_bits/Textiles_B.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Textiles_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Textiles_C",
+      "path": "models/props/resource_bits/Textiles_C.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Textiles_C.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Textiles_Stack_Large",
+      "path": "models/props/resource_bits/Textiles_Stack_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Textiles_Stack_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Textiles_Stack_Large_Colored",
+      "path": "models/props/resource_bits/Textiles_Stack_Large_Colored.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Textiles_Stack_Large_Colored.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Textiles_Stack_Small",
+      "path": "models/props/resource_bits/Textiles_Stack_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Textiles_Stack_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Log_A",
+      "path": "models/props/resource_bits/Wood_Log_A.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Log_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Log_B",
+      "path": "models/props/resource_bits/Wood_Log_B.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Log_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Log_Stack",
+      "path": "models/props/resource_bits/Wood_Log_Stack.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Log_Stack.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Plank_A",
+      "path": "models/props/resource_bits/Wood_Plank_A.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Plank_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Plank_B",
+      "path": "models/props/resource_bits/Wood_Plank_B.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Plank_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Plank_C",
+      "path": "models/props/resource_bits/Wood_Plank_C.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Plank_C.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Planks_Stack_Large",
+      "path": "models/props/resource_bits/Wood_Planks_Stack_Large.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Planks_Stack_Large.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Planks_Stack_Medium",
+      "path": "models/props/resource_bits/Wood_Planks_Stack_Medium.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Planks_Stack_Medium.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "Wood_Planks_Stack_Small",
+      "path": "models/props/resource_bits/Wood_Planks_Stack_Small.gltf",
+      "source_path": "resource/KayKit_ResourceBits_1.0_FREE/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Planks_Stack_Small.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_resource_bits"
+    },
+    {
+      "name": "anvil",
+      "path": "models/props/rpg_tools/anvil.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/anvil.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "axe",
+      "path": "models/props/rpg_tools/axe.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/axe.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "blueprint",
+      "path": "models/props/rpg_tools/blueprint.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/blueprint.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "blueprint_stacked",
+      "path": "models/props/rpg_tools/blueprint_stacked.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/blueprint_stacked.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "bucket_metal",
+      "path": "models/props/rpg_tools/bucket_metal.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/bucket_metal.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "chisel",
+      "path": "models/props/rpg_tools/chisel.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/chisel.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "compass_base",
+      "path": "models/props/rpg_tools/compass_base.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/compass_base.gltf",
+      "meshes": 3,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "drafting_compass",
+      "path": "models/props/rpg_tools/drafting_compass.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/drafting_compass.gltf",
+      "meshes": 4,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "file",
+      "path": "models/props/rpg_tools/file.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/file.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "grindstone",
+      "path": "models/props/rpg_tools/grindstone.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/grindstone.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "hammer",
+      "path": "models/props/rpg_tools/hammer.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/hammer.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "handdrill",
+      "path": "models/props/rpg_tools/handdrill.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/handdrill.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "handplane",
+      "path": "models/props/rpg_tools/handplane.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/handplane.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "journal_closed",
+      "path": "models/props/rpg_tools/journal_closed.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/journal_closed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "journal_open",
+      "path": "models/props/rpg_tools/journal_open.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/journal_open.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "knife",
+      "path": "models/props/rpg_tools/knife.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/knife.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "lantern",
+      "path": "models/props/rpg_tools/lantern.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/lantern.gltf",
+      "meshes": 2,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "magnifying_glass",
+      "path": "models/props/rpg_tools/magnifying_glass.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/magnifying_glass.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "mallet",
+      "path": "models/props/rpg_tools/mallet.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/mallet.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "map",
+      "path": "models/props/rpg_tools/map.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/map.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "map_empty",
+      "path": "models/props/rpg_tools/map_empty.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/map_empty.gltf",
+      "meshes": 1,
+      "materials": 2,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "map_rolled",
+      "path": "models/props/rpg_tools/map_rolled.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/map_rolled.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "nail",
+      "path": "models/props/rpg_tools/nail.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/nail.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "pencil_A_long",
+      "path": "models/props/rpg_tools/pencil_A_long.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/pencil_A_long.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "pencil_A_short",
+      "path": "models/props/rpg_tools/pencil_A_short.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/pencil_A_short.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "pencil_B_long",
+      "path": "models/props/rpg_tools/pencil_B_long.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/pencil_B_long.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "pencil_B_short",
+      "path": "models/props/rpg_tools/pencil_B_short.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/pencil_B_short.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "pickaxe",
+      "path": "models/props/rpg_tools/pickaxe.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/pickaxe.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "rope_bundle_A",
+      "path": "models/props/rpg_tools/rope_bundle_A.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/rope_bundle_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "rope_bundle_B",
+      "path": "models/props/rpg_tools/rope_bundle_B.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/rope_bundle_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "saw",
+      "path": "models/props/rpg_tools/saw.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/saw.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "scissors",
+      "path": "models/props/rpg_tools/scissors.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/scissors.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screw_A",
+      "path": "models/props/rpg_tools/screw_A.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screw_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screw_B",
+      "path": "models/props/rpg_tools/screw_B.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screw_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_A_long",
+      "path": "models/props/rpg_tools/screwdriver_A_long.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_A_long.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_A_long_color",
+      "path": "models/props/rpg_tools/screwdriver_A_long_color.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_A_long_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_A_short",
+      "path": "models/props/rpg_tools/screwdriver_A_short.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_A_short.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_A_short_color",
+      "path": "models/props/rpg_tools/screwdriver_A_short_color.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_A_short_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_B_long",
+      "path": "models/props/rpg_tools/screwdriver_B_long.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_B_long.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_B_long_color",
+      "path": "models/props/rpg_tools/screwdriver_B_long_color.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_B_long_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_B_short",
+      "path": "models/props/rpg_tools/screwdriver_B_short.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_B_short.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "screwdriver_B_short_color",
+      "path": "models/props/rpg_tools/screwdriver_B_short_color.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/screwdriver_B_short_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "shovel",
+      "path": "models/props/rpg_tools/shovel.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/shovel.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "tongs",
+      "path": "models/props/rpg_tools/tongs.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/tongs.gltf",
+      "meshes": 2,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "torch",
+      "path": "models/props/rpg_tools/torch.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/torch.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "torch_burnt",
+      "path": "models/props/rpg_tools/torch_burnt.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/torch_burnt.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "trowel",
+      "path": "models/props/rpg_tools/trowel.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/trowel.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "wrench_A",
+      "path": "models/props/rpg_tools/wrench_A.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/wrench_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "wrench_B",
+      "path": "models/props/rpg_tools/wrench_B.gltf",
+      "source_path": "resource/KayKit_RPGToolsBits_1.0_FREE/KayKit_RPGToolsBits_1.0_FREE/Assets/gltf/wrench_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "kaykit_rpg_tools"
+    },
+    {
+      "name": "arrow_bow",
+      "path": "models/props/adventurer_gear/arrow_bow.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "arrow_bow_bundle",
+      "path": "models/props/adventurer_gear/arrow_bow_bundle.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow_bundle.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "arrow_crossbow",
+      "path": "models/props/adventurer_gear/arrow_crossbow.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "arrow_crossbow_bundle",
+      "path": "models/props/adventurer_gear/arrow_crossbow_bundle.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow_bundle.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "axe_1handed",
+      "path": "models/props/adventurer_gear/axe_1handed.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_1handed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "axe_2handed",
+      "path": "models/props/adventurer_gear/axe_2handed.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_2handed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "bow",
+      "path": "models/props/adventurer_gear/bow.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "bow_withString",
+      "path": "models/props/adventurer_gear/bow_withString.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow_withString.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "crossbow_1handed",
+      "path": "models/props/adventurer_gear/crossbow_1handed.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_1handed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "crossbow_2handed",
+      "path": "models/props/adventurer_gear/crossbow_2handed.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "dagger",
+      "path": "models/props/adventurer_gear/dagger.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/dagger.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "mug_empty",
+      "path": "models/props/adventurer_gear/mug_empty.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_empty.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "mug_full",
+      "path": "models/props/adventurer_gear/mug_full.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_full.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "quiver",
+      "path": "models/props/adventurer_gear/quiver.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/quiver.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_badge",
+      "path": "models/props/adventurer_gear/shield_badge.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_badge_color",
+      "path": "models/props/adventurer_gear/shield_badge_color.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_round",
+      "path": "models/props/adventurer_gear/shield_round.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_round_barbarian",
+      "path": "models/props/adventurer_gear/shield_round_barbarian.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_barbarian.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_round_color",
+      "path": "models/props/adventurer_gear/shield_round_color.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_spikes",
+      "path": "models/props/adventurer_gear/shield_spikes.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_spikes_color",
+      "path": "models/props/adventurer_gear/shield_spikes_color.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_square",
+      "path": "models/props/adventurer_gear/shield_square.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "shield_square_color",
+      "path": "models/props/adventurer_gear/shield_square_color.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "smokebomb",
+      "path": "models/props/adventurer_gear/smokebomb.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/smokebomb.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "spellbook_closed",
+      "path": "models/props/adventurer_gear/spellbook_closed.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_closed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "spellbook_open",
+      "path": "models/props/adventurer_gear/spellbook_open.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_open.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "staff",
+      "path": "models/props/adventurer_gear/staff.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/staff.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "sword_1handed",
+      "path": "models/props/adventurer_gear/sword_1handed.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_1handed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "sword_2handed",
+      "path": "models/props/adventurer_gear/sword_2handed.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "sword_2handed_color",
+      "path": "models/props/adventurer_gear/sword_2handed_color.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed_color.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "wand",
+      "path": "models/props/adventurer_gear/wand.gltf",
+      "source_path": "Player/KayKit_Adventurers_2.0_FREE/Assets/gltf/wand.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "adventurer_gear"
+    },
+    {
+      "name": "Skeleton_Arrow",
+      "path": "models/props/skeleton_gear/Skeleton_Arrow.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Arrow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Arrow_Broken",
+      "path": "models/props/skeleton_gear/Skeleton_Arrow_Broken.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Arrow_Broken.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Arrow_Broken_Half",
+      "path": "models/props/skeleton_gear/Skeleton_Arrow_Broken_Half.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Arrow_Broken_Half.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Arrow_Half",
+      "path": "models/props/skeleton_gear/Skeleton_Arrow_Half.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Arrow_Half.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Axe",
+      "path": "models/props/skeleton_gear/Skeleton_Axe.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Axe.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Blade",
+      "path": "models/props/skeleton_gear/Skeleton_Blade.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Blade.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Crossbow",
+      "path": "models/props/skeleton_gear/Skeleton_Crossbow.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Crossbow.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Quiver",
+      "path": "models/props/skeleton_gear/Skeleton_Quiver.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Quiver.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Shield_Large_A",
+      "path": "models/props/skeleton_gear/Skeleton_Shield_Large_A.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Shield_Large_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Shield_Large_B",
+      "path": "models/props/skeleton_gear/Skeleton_Shield_Large_B.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Shield_Large_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Shield_Small_A",
+      "path": "models/props/skeleton_gear/Skeleton_Shield_Small_A.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Shield_Small_A.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Shield_Small_B",
+      "path": "models/props/skeleton_gear/Skeleton_Shield_Small_B.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Shield_Small_B.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    },
+    {
+      "name": "Skeleton_Staff",
+      "path": "models/props/skeleton_gear/Skeleton_Staff.gltf",
+      "source_path": "enemies/KayKit_Skeletons_1.1_FREE/KayKit_Skeletons_1.1_FREE/assets/gltf/Skeleton_Staff.gltf",
+      "meshes": 1,
+      "materials": 1,
+      "license": "CC0-1.0",
+      "pack": "skeleton_gear"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "source_gdshader": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/shader/projectile_core.gdshader",
+  "blending": "additive",
+  "render_modes": [
+    "unshaded",
+    "blend_add",
+    "cull_disabled"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0,0.8,0.2)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0,0.4,0.1)"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color = vec3(0.6,0.1,0.05)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "color_curve",
+      "hint_or_default": "= 4.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(0.1, 0.5)"
+    },
+    {
+      "type": "float",
+      "name": "noise_curve",
+      "hint_or_default": ": hint_range(0.0, 8.0, 0.1) = 1.0"
+    },
+    {
+      "type": "float",
+      "name": "grow_amount",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.05) = 1.0"
+    },
+    {
+      "type": "float",
+      "name": "wave_scale",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "wave_offset",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.6"
+    },
+    {
+      "type": "float",
+      "name": "wave_speed",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "wave_noise",
+      "hint_or_default": "= 0.6"
+    },
+    {
+      "type": "float",
+      "name": "wave_detail",
+      "hint_or_default": "= 3.0"
+    },
+    {
+      "type": "float",
+      "name": "wave_twist",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "spiral_amount",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.1) = 0.3"
+    },
+    {
+      "type": "float",
+      "name": "spiral_scale",
+      "hint_or_default": "= 20.0"
+    },
+    {
+      "type": "int",
+      "name": "spiral_count",
+      "hint_or_default": "= 3"
+    },
+    {
+      "type": "float",
+      "name": "spiral_speed",
+      "hint_or_default": "= 20.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.2"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.AdditiveBlending",
+    "side": "THREE.DoubleSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "emission",
+      "color_curve",
+      "noise_texture",
+      "noise_scale",
+      "noise_scroll",
+      "noise_curve",
+      "grow_amount",
+      "wave_scale",
+      "wave_offset",
+      "wave_speed",
+      "wave_noise",
+      "wave_detail",
+      "wave_twist",
+      "spiral_amount",
+      "spiral_scale",
+      "spiral_count",
+      "spiral_speed",
+      "edge_hardness",
+      "edge_position"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "source_gdshader": "VFX/FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/shader/fire_overlay.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded",
+    "cull_disabled"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 4.0"
+    },
+    {
+      "type": "float",
+      "name": "color_curve",
+      "hint_or_default": ": hint_range(0.05, 32.0, 0.01) = 1.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(0.0, 0.3)"
+    },
+    {
+      "type": "float",
+      "name": "edge_bottom",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.1"
+    },
+    {
+      "type": "float",
+      "name": "edge_top",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.9"
+    },
+    {
+      "type": "float",
+      "name": "flame_density",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "wobble_amount",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "wobble_frequency",
+      "hint_or_default": "= 12.0"
+    },
+    {
+      "type": "float",
+      "name": "wobble_scroll",
+      "hint_or_default": "= 4.0"
+    },
+    {
+      "type": "float",
+      "name": "grow_offset",
+      "hint_or_default": "= 0.03"
+    },
+    {
+      "type": "float",
+      "name": "offset_animation",
+      "hint_or_default": "= 0.02"
+    },
+    {
+      "type": "float",
+      "name": "effect_amount",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 1.0"
+    },
+    {
+      "type": "float",
+      "name": "speed_scale",
+      "hint_or_default": "= 1.0"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.DoubleSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "color_curve",
+      "noise_texture",
+      "noise_scale",
+      "noise_scroll",
+      "edge_bottom",
+      "edge_top",
+      "flame_density",
+      "wobble_amount",
+      "wobble_frequency",
+      "wobble_scroll",
+      "grow_offset",
+      "offset_animation",
+      "effect_amount",
+      "speed_scale"
+    ]
+  }
+}

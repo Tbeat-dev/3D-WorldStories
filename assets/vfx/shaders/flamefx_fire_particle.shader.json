@@ -1,0 +1,134 @@
+{
+  "source_gdshader": "VFX/FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/shader/fire_particle.gdshader",
+  "blending": "alpha_mix",
+  "render_modes": [
+    "unshaded",
+    "blend_mix"
+  ],
+  "uses_depth_buffer": true,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 4.0"
+    },
+    {
+      "type": "float",
+      "name": "color_curve",
+      "hint_or_default": ": hint_range(0.05, 32.0, 0.01) = 1.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(0.0, 1.0)"
+    },
+    {
+      "type": "float",
+      "name": "flame_density",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "vec3",
+      "name": "flame_direction",
+      "hint_or_default": "= vec3(0.0, 1.0, 0.0)"
+    },
+    {
+      "type": "float",
+      "name": "wobble_amount",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "wobble_frequency",
+      "hint_or_default": "= 12.0"
+    },
+    {
+      "type": "float",
+      "name": "wobble_scroll",
+      "hint_or_default": "= 4.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.9"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.2"
+    },
+    {
+      "type": "bool",
+      "name": "proximity_fade",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "proximity_fade_distance",
+      "hint_or_default": ": hint_range(0.0, 4096.0, 0.01)"
+    },
+    {
+      "type": "sampler2D",
+      "name": "depth_texture",
+      "hint_or_default": ": hint_depth_texture, repeat_disable, filter_nearest"
+    },
+    {
+      "type": "float",
+      "name": "effect_amount",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 1.0"
+    },
+    {
+      "type": "float",
+      "name": "speed_scale",
+      "hint_or_default": "= 1.0"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": true,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "color_curve",
+      "noise_texture",
+      "noise_scale",
+      "noise_scroll",
+      "flame_density",
+      "flame_direction",
+      "wobble_amount",
+      "wobble_frequency",
+      "wobble_scroll",
+      "edge_hardness",
+      "edge_position",
+      "proximity_fade",
+      "proximity_fade_distance",
+      "depth_texture",
+      "effect_amount",
+      "speed_scale"
+    ]
+  }
+}

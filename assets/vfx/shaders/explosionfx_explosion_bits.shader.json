@@ -1,0 +1,37 @@
+{
+  "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_bits.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission"
+    ]
+  }
+}

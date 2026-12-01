@@ -1,0 +1,51 @@
+{
+  "source_gdshader": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/shader/ground_streaks.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded",
+    "cull_disabled",
+    "depth_prepass_alpha"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 4.0"
+    },
+    {
+      "type": "float",
+      "name": "streaks_frequency",
+      "hint_or_default": "= 8.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.DoubleSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "emission",
+      "streaks_frequency",
+      "edge_hardness",
+      "edge_position"
+    ]
+  }
+}

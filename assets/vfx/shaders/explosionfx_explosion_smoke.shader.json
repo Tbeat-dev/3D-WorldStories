@@ -1,0 +1,107 @@
+{
+  "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_smoke.gdshader",
+  "blending": "normal",
+  "render_modes": [],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "float",
+      "name": "effect_decay",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "bool",
+      "name": "is_particle",
+      "hint_or_default": "= true"
+    },
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "smoke_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "extra_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(0.0, 0.2)"
+    },
+    {
+      "type": "bool",
+      "name": "use_stepped_shading",
+      "hint_or_default": "= true"
+    },
+    {
+      "type": "float",
+      "name": "shadow_steps",
+      "hint_or_default": ": hint_range(2.0, 12.0, 0.01) = 3.0"
+    },
+    {
+      "type": "float",
+      "name": "displacement_amount",
+      "hint_or_default": "= 0.2"
+    },
+    {
+      "type": "float",
+      "name": "pole_displacement_amount",
+      "hint_or_default": "= 0.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "normal_texture",
+      "hint_or_default": ""
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "effect_decay",
+      "is_particle",
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "emission",
+      "smoke_texture",
+      "noise_scale",
+      "extra_scale",
+      "noise_scroll",
+      "use_stepped_shading",
+      "shadow_steps",
+      "displacement_amount",
+      "pole_displacement_amount",
+      "normal_texture"
+    ]
+  }
+}

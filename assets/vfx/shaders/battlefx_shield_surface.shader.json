@@ -1,0 +1,85 @@
+{
+  "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/shield_surface.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "float",
+      "name": "effect_decay",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(-0.2, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "noise_twist",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "noise_shape",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "bool",
+      "name": "double_noise",
+      "hint_or_default": "= true"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "effect_decay",
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "emission",
+      "noise_texture",
+      "noise_scale",
+      "noise_scroll",
+      "noise_twist",
+      "noise_shape",
+      "double_noise"
+    ]
+  }
+}

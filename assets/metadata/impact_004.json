@@ -1,0 +1,371 @@
+{
+  "id": "impact_004",
+  "name": "vfx_hit_02",
+  "category": "impact",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/effects/hit/vfx_hit_02.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_hit_02_curve_1.png",
+    "textures/vfx/generated_luts/vfx_hit_02_curve_2.png",
+    "textures/vfx/generated_luts/vfx_hit_02_curve_3.png",
+    "textures/vfx/generated_luts/vfx_hit_02_curve_4.png",
+    "textures/vfx/generated_luts/vfx_hit_02_curve_5.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_fm4iy",
+      "path": "textures/vfx/generated_luts/vfx_hit_02_curve_1.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_e48sq",
+      "path": "textures/vfx/generated_luts/vfx_hit_02_curve_2.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_3jdin",
+      "path": "textures/vfx/generated_luts/vfx_hit_02_curve_3.png",
+      "points": [
+        [
+          0.0,
+          0.764045
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_gmgti",
+      "path": "textures/vfx/generated_luts/vfx_hit_02_curve_4.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.2,
+          0.7
+        ],
+        [
+          0.5,
+          0.7
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_4cx5s",
+      "path": "textures/vfx/generated_luts/vfx_hit_02_curve_5.png",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1e-05,
+          0.90000004
+        ],
+        [
+          0.1,
+          0.6
+        ],
+        [
+          0.7,
+          0.6
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/glow.gdshader",
+      "threejs_vertex": "vfx/shaders/stylizedhitfx_glow.vert.glsl",
+      "threejs_fragment": "vfx/shaders/stylizedhitfx_glow.frag.glsl",
+      "shader_config": "vfx/shaders/stylizedhitfx_glow.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "additive"
+    },
+    {
+      "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/streaks.gdshader",
+      "threejs_vertex": "vfx/shaders/stylizedhitfx_streaks.vert.glsl",
+      "threejs_fragment": "vfx/shaders/stylizedhitfx_streaks.frag.glsl",
+      "shader_config": "vfx/shaders/stylizedhitfx_streaks.shader.json",
+      "uses_depth_buffer": true,
+      "blending": "additive"
+    },
+    {
+      "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/four_point_star.gdshader",
+      "threejs_vertex": "vfx/shaders/stylizedhitfx_four_point_star.vert.glsl",
+      "threejs_fragment": "vfx/shaders/stylizedhitfx_four_point_star.frag.glsl",
+      "shader_config": "vfx/shaders/stylizedhitfx_four_point_star.shader.json",
+      "uses_depth_buffer": true,
+      "blending": "additive"
+    }
+  ],
+  "particle_type": [
+    "GPUParticles3D"
+  ],
+  "particle_emitters": [
+    {
+      "name": "GPUParticles3D4",
+      "particle_type": "GPUParticles3D",
+      "amount": null,
+      "lifetime": 0.3,
+      "one_shot": true,
+      "explosiveness": 1.0,
+      "emitting": false,
+      "draw_pass_mesh": "SphereMesh",
+      "draw_pass_props": {
+        "radius": "0.05",
+        "height": "0.6"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": "180.0",
+        "gravity": "Vector3(0, -10, 0)",
+        "initial_velocity_min": "4.0",
+        "initial_velocity_max": "7.0",
+        "scale_min": "0.7",
+        "scale_max": "1.3",
+        "scale_curve": "SubResource(\"CurveTexture_3ytvb\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": null,
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "spread": "180.0",
+          "initial_velocity_min": "4.0",
+          "initial_velocity_max": "7.0",
+          "gravity": "Vector3(0, -10, 0)",
+          "scale_min": "0.7",
+          "scale_max": "1.3",
+          "scale_curve": "SubResource(\"CurveTexture_3ytvb\")"
+        }
+      }
+    },
+    {
+      "name": "GPUParticles3D2",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.3,
+      "one_shot": true,
+      "explosiveness": 0.9,
+      "emitting": false,
+      "draw_pass_mesh": "QuadMesh",
+      "draw_pass_props": {
+        "size": "Vector2(2, 2)"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": "SubResource(\"CurveTexture_vj1h5\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_fm4iy\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_curve": "SubResource(\"CurveTexture_vj1h5\")",
+          "alpha_curve": "SubResource(\"CurveTexture_fm4iy\")"
+        }
+      }
+    },
+    {
+      "name": "HitCore",
+      "particle_type": "GPUParticles3D",
+      "amount": 2,
+      "lifetime": 0.6,
+      "one_shot": true,
+      "explosiveness": 1.0,
+      "emitting": false,
+      "draw_pass_mesh": "QuadMesh",
+      "draw_pass_props": {
+        "size": "Vector2(0.5, 0.5)"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": "180.0",
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": "0.01",
+        "initial_velocity_max": "0.01",
+        "scale_min": "3.0",
+        "scale_max": "5.0",
+        "scale_curve": "SubResource(\"CurveTexture_3jdin\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_e48sq\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "spread": "180.0",
+          "initial_velocity_min": "0.01",
+          "initial_velocity_max": "0.01",
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_min": "3.0",
+          "scale_max": "5.0",
+          "scale_curve": "SubResource(\"CurveTexture_3jdin\")",
+          "alpha_curve": "SubResource(\"CurveTexture_e48sq\")"
+        }
+      }
+    }
+  ],
+  "lifetime": 0.6,
+  "blending": [
+    "additive"
+  ],
+  "animation": [
+    {
+      "id": "Animation_fm4iy",
+      "name": "Animation_fm4iy",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_3ytvb",
+      "name": "main",
+      "length": 1.6,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_vj1h5",
+      "name": "stop",
+      "length": 0.001,
+      "loop_mode": null
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_fm4iy",
+      "shader_ref": "ExtResource(\"1_3ytvb\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(1, 0.8, 0.4, 1)",
+        "emission": "2.0",
+        "emission_mult": "1.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_3ytvb",
+      "shader_ref": "ExtResource(\"1_3ytvb\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(1, 0.8, 0.4, 1)",
+        "emission": "2.0",
+        "emission_mult": "1.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_vj1h5",
+      "shader_ref": "ExtResource(\"2_fm4iy\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(1, 0.8, 0.4, 1)",
+        "emission": "4.0",
+        "emission_mult": "1.0",
+        "streaks1_count": "15.0",
+        "streaks2_count": "21.0",
+        "streaks_fade": "0.7199999392025598",
+        "streaks_thickness": "0.0",
+        "center_radius": "0.0",
+        "fade_radius": "0.38999999128272",
+        "proximity_fade": "false",
+        "proximity_fade_distance": "1.0",
+        "billboard": "false"
+      }
+    },
+    {
+      "id": "ShaderMaterial_e48sq",
+      "shader_ref": "ExtResource(\"5_3jdin\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(1, 0.8, 0.4, 1)",
+        "emission": "2.0",
+        "emission_mult": "1.0",
+        "star_shape": "0.59999999031412",
+        "star_smoothness": "0.10000000149012",
+        "proximity_fade": "false",
+        "proximity_fade_distance": "0.3"
+      }
+    }
+  ],
+  "lights": [
+    {
+      "name": "VFXOmniLightBB",
+      "type": "OmniLight3D",
+      "props": {
+        "light_color": "Color(1, 0.8, 0.4, 1)",
+        "light_energy": "0.0",
+        "light_indirect_energy": "0.0",
+        "light_volumetric_fog_energy": "0.0",
+        "omni_range": "3.0",
+        "script": "ExtResource(\"3_vj1h5\")",
+        "light_mult": "0.0",
+        "vfx_light_energy": "2.0"
+      }
+    }
+  ],
+  "dependencies": {
+    "scripts": [
+      "HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/script/VFXImpactBB.gd",
+      "HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/shared/script/VFXOmniLightBB.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.Points",
+    "THREE.BufferGeometry",
+    "THREE.ShaderMaterial",
+    "THREE.InstancedMesh",
+    "THREE.Mesh",
+    "Custom Timeline/Tween Controller",
+    "THREE.PointLight"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

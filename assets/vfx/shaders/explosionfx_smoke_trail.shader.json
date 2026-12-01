@@ -1,0 +1,29 @@
+{
+  "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/smoke_trail.gdshader",
+  "blending": "normal",
+  "render_modes": [],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "tertiary_color",
+      "noise_texture"
+    ]
+  }
+}

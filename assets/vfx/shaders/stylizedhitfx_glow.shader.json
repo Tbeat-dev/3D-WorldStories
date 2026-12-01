@@ -1,0 +1,44 @@
+{
+  "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/glow.gdshader",
+  "blending": "additive",
+  "render_modes": [
+    "unshaded",
+    "blend_add"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0, 0.8, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "emission_mult",
+      "hint_or_default": "= 1.0"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.AdditiveBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "emission_mult"
+    ]
+  }
+}

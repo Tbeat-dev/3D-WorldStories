@@ -1,0 +1,74 @@
+{
+  "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/four_point_star.gdshader",
+  "blending": "additive",
+  "render_modes": [
+    "unshaded",
+    "blend_add"
+  ],
+  "uses_depth_buffer": true,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0, 0.8, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "emission_mult",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "star_shape",
+      "hint_or_default": ": hint_range(0.1, 2.0, 0.01) = 2.0"
+    },
+    {
+      "type": "float",
+      "name": "star_smoothness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.1) = 0.1"
+    },
+    {
+      "type": "bool",
+      "name": "proximity_fade",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "proximity_fade_distance",
+      "hint_or_default": ": hint_range(0.0, 8.0, 0.1) = 0.5"
+    },
+    {
+      "type": "sampler2D",
+      "name": "depth_texture",
+      "hint_or_default": ": hint_depth_texture, repeat_disable, filter_nearest"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.AdditiveBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": true,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "emission_mult",
+      "star_shape",
+      "star_smoothness",
+      "proximity_fade",
+      "proximity_fade_distance",
+      "depth_texture"
+    ]
+  }
+}

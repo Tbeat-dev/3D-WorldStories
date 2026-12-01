@@ -1,0 +1,944 @@
+{
+  "id": "explosion_002",
+  "name": "vfx_ground_explosion_01",
+  "category": "explosion",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/effects/ground/vfx_ground_explosion_01.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_noise_1.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_noise_2.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_1.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_2.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_3.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_4.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_5.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_6.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_7.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_8.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_9.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_10.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_11.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_12.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_13.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_14.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_15.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_16.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_17.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_gradient_1.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_gradient_2.png",
+    "textures/vfx/generated_luts/vfx_ground_explosion_01_gradient_3.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_4cny8",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_noise_1.png"
+    },
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_ughyj",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_noise_2.png"
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_0u4ak",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_1.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_bpqph",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_2.png",
+      "points": [
+        [
+          0.0,
+          0.8
+        ],
+        [
+          1.0,
+          1.4
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_n1577",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_3.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_53i7c",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_4.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.25842702
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_8xw72",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_5.png",
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.3,
+          1.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_jfsgt",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_6.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_rd3gk",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_7.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_62tms",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_8.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_qlius",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_9.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_gxqgr",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_10.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.1966293
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_kf3ta",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_11.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_cdd4d",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_12.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_ptm4r",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_13.png",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.05504588,
+          0.5842697
+        ],
+        [
+          0.6376147,
+          1.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_i2ml5",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_14.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_q0wax",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_15.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.4044944
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_3s3gu",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_16.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_jqho7",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_curve_17.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_rbdri",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_gradient_1.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          0.9918033
+        ],
+        "colors": [
+          [
+            0.0,
+            0.99215686,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.6666667
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_v1d73",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_gradient_2.png",
+      "gradient": {
+        "offsets": [
+          0.00625,
+          1.0
+        ],
+        "colors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_2vvtl",
+      "path": "textures/vfx/generated_luts/vfx_ground_explosion_01_gradient_3.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_core.gdshader",
+      "threejs_vertex": "vfx/shaders/explosionfx_explosion_core.vert.glsl",
+      "threejs_fragment": "vfx/shaders/explosionfx_explosion_core.frag.glsl",
+      "shader_config": "vfx/shaders/explosionfx_explosion_core.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_smoke.gdshader",
+      "threejs_vertex": "vfx/shaders/explosionfx_explosion_smoke.vert.glsl",
+      "threejs_fragment": "vfx/shaders/explosionfx_explosion_smoke.frag.glsl",
+      "shader_config": "vfx/shaders/explosionfx_explosion_smoke.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_rings.gdshader",
+      "threejs_vertex": "vfx/shaders/explosionfx_explosion_rings.vert.glsl",
+      "threejs_fragment": "vfx/shaders/explosionfx_explosion_rings.frag.glsl",
+      "shader_config": "vfx/shaders/explosionfx_explosion_rings.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "additive"
+    },
+    {
+      "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_impact.gdshader",
+      "threejs_vertex": "vfx/shaders/explosionfx_explosion_impact.vert.glsl",
+      "threejs_fragment": "vfx/shaders/explosionfx_explosion_impact.frag.glsl",
+      "shader_config": "vfx/shaders/explosionfx_explosion_impact.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "additive"
+    },
+    {
+      "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_trails.gdshader",
+      "threejs_vertex": "vfx/shaders/explosionfx_explosion_trails.vert.glsl",
+      "threejs_fragment": "vfx/shaders/explosionfx_explosion_trails.frag.glsl",
+      "shader_config": "vfx/shaders/explosionfx_explosion_trails.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "additive"
+    },
+    {
+      "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/explosion_bits.gdshader",
+      "threejs_vertex": "vfx/shaders/explosionfx_explosion_bits.vert.glsl",
+      "threejs_fragment": "vfx/shaders/explosionfx_explosion_bits.frag.glsl",
+      "shader_config": "vfx/shaders/explosionfx_explosion_bits.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/shader/smoke_trail.gdshader",
+      "threejs_vertex": "vfx/shaders/explosionfx_smoke_trail.vert.glsl",
+      "threejs_fragment": "vfx/shaders/explosionfx_smoke_trail.frag.glsl",
+      "shader_config": "vfx/shaders/explosionfx_smoke_trail.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    }
+  ],
+  "particle_type": [
+    "GPUParticles3D"
+  ],
+  "particle_emitters": [
+    {
+      "name": "Core",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.5,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "SphereMesh",
+      "draw_pass_props": {
+        "radius": "1.2",
+        "height": "2.4"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": "SubResource(\"CurveTexture_bt85g\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_khwa3\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "emission_shape_offset": "Vector3(0, 0.6, 0)",
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_curve": "SubResource(\"CurveTexture_bt85g\")",
+          "alpha_curve": "SubResource(\"CurveTexture_khwa3\")"
+        }
+      }
+    },
+    {
+      "name": "Smoke",
+      "particle_type": "GPUParticles3D",
+      "amount": 32,
+      "lifetime": 2.0,
+      "one_shot": true,
+      "explosiveness": 1.0,
+      "emitting": false,
+      "draw_pass_mesh": "SphereMesh",
+      "draw_pass_props": {},
+      "process_material": {
+        "emission_shape": "1",
+        "direction": "Vector3(0, 1, 0)",
+        "spread": "60.0",
+        "gravity": "Vector3(0, 2, 0)",
+        "initial_velocity_min": "2.0",
+        "initial_velocity_max": "4.0",
+        "scale_min": "0.5",
+        "scale_max": "1.5",
+        "scale_curve": "SubResource(\"CurveTexture_bkmyn\")",
+        "color_ramp": null,
+        "color_initial_ramp": "SubResource(\"GradientTexture1D_40q0y\")",
+        "alpha_curve": "SubResource(\"CurveTexture_d57pj\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "particle_flag_align_y": "true",
+          "emission_shape_offset": "Vector3(0, 0.2, 0)",
+          "emission_shape": "1",
+          "emission_sphere_radius": "1.0",
+          "direction": "Vector3(0, 1, 0)",
+          "spread": "60.0",
+          "initial_velocity_min": "2.0",
+          "initial_velocity_max": "4.0",
+          "gravity": "Vector3(0, 2, 0)",
+          "damping_min": "4.0",
+          "damping_max": "4.0",
+          "scale_min": "0.5",
+          "scale_max": "1.5",
+          "scale_curve": "SubResource(\"CurveTexture_bkmyn\")",
+          "color_initial_ramp": "SubResource(\"GradientTexture1D_40q0y\")",
+          "alpha_curve": "SubResource(\"CurveTexture_d57pj\")"
+        }
+      }
+    },
+    {
+      "name": "Rings",
+      "particle_type": "GPUParticles3D",
+      "amount": 2,
+      "lifetime": 1.0,
+      "one_shot": true,
+      "explosiveness": 0.8,
+      "emitting": false,
+      "draw_pass_mesh": "CylinderMesh",
+      "draw_pass_props": {
+        "top_radius": "1.0",
+        "bottom_radius": "1.2",
+        "height": "1.0",
+        "cap_top": "false",
+        "cap_bottom": "false"
+      },
+      "process_material": {
+        "emission_shape": "1",
+        "direction": "Vector3(0, 1, 0)",
+        "spread": "0.0",
+        "gravity": "Vector3(0, 1, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": "1.0",
+        "scale_min": null,
+        "scale_max": "1.1999999",
+        "scale_curve": "SubResource(\"CurveXYZTexture_4r3rt\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_3r17d\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": "true",
+        "raw_props": {
+          "particle_flag_rotate_y": "true",
+          "emission_shape_offset": "Vector3(0, 0.5, 0)",
+          "emission_shape_scale": "Vector3(0, 1, 0)",
+          "emission_shape": "1",
+          "emission_sphere_radius": "1.0",
+          "angle_min": "-720.0",
+          "angle_max": "720.0",
+          "direction": "Vector3(0, 1, 0)",
+          "spread": "0.0",
+          "initial_velocity_max": "1.0",
+          "gravity": "Vector3(0, 1, 0)",
+          "scale_max": "1.1999999",
+          "scale_curve": "SubResource(\"CurveXYZTexture_4r3rt\")",
+          "alpha_curve": "SubResource(\"CurveTexture_3r17d\")"
+        }
+      }
+    },
+    {
+      "name": "Impact1",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 1.5,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "CylinderMesh",
+      "draw_pass_props": {
+        "top_radius": "5.0",
+        "bottom_radius": "0.4",
+        "height": "1.0",
+        "rings": "8",
+        "cap_top": "false",
+        "cap_bottom": "false"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": "0.9",
+        "scale_max": "1.1",
+        "scale_curve": null,
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_4mmu1\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": "true",
+        "raw_props": {
+          "particle_flag_rotate_y": "true",
+          "emission_shape_offset": "Vector3(0, 0.5, 0)",
+          "angle_min": "-720.0",
+          "angle_max": "720.0",
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_min": "0.9",
+          "scale_max": "1.1",
+          "alpha_curve": "SubResource(\"CurveTexture_4mmu1\")"
+        }
+      }
+    },
+    {
+      "name": "Impact2",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.8,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "CylinderMesh",
+      "draw_pass_props": {
+        "top_radius": "5.0",
+        "bottom_radius": "0.4",
+        "height": "0.001",
+        "rings": "8",
+        "cap_top": "false",
+        "cap_bottom": "false"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": "0.9",
+        "scale_max": "1.1",
+        "scale_curve": "SubResource(\"CurveTexture_fwt55\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_q4j0p\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": "true",
+        "raw_props": {
+          "particle_flag_rotate_y": "true",
+          "emission_shape_offset": "Vector3(0, 0.02, 0)",
+          "angle_min": "-720.0",
+          "angle_max": "720.0",
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_min": "0.9",
+          "scale_max": "1.1",
+          "scale_curve": "SubResource(\"CurveTexture_fwt55\")",
+          "alpha_curve": "SubResource(\"CurveTexture_q4j0p\")"
+        }
+      }
+    },
+    {
+      "name": "Shrapnel",
+      "particle_type": "GPUParticles3D",
+      "amount": 16,
+      "lifetime": 1.0,
+      "one_shot": true,
+      "explosiveness": 1.0,
+      "emitting": false,
+      "draw_pass_mesh": "TubeTrailMesh",
+      "draw_pass_props": {
+        "radius": "0.1",
+        "section_length": "0.3",
+        "section_rings": "8",
+        "cap_top": "false",
+        "cap_bottom": "false",
+        "curve": "SubResource(\"Curve_ptm4r\")"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": "Vector3(0, 1, 0)",
+        "spread": "75.0",
+        "gravity": "Vector3(0, -10, 0)",
+        "initial_velocity_min": "15.0",
+        "initial_velocity_max": "30.0",
+        "scale_min": "0.5",
+        "scale_max": "1.5",
+        "scale_curve": "SubResource(\"CurveTexture_7ha0j\")",
+        "color_ramp": null,
+        "color_initial_ramp": "SubResource(\"GradientTexture1D_wpgrv\")",
+        "alpha_curve": "SubResource(\"CurveTexture_8khmy\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "particle_flag_align_y": "true",
+          "direction": "Vector3(0, 1, 0)",
+          "spread": "75.0",
+          "initial_velocity_min": "15.0",
+          "initial_velocity_max": "30.0",
+          "gravity": "Vector3(0, -10, 0)",
+          "damping_min": "20.0",
+          "damping_max": "40.0",
+          "scale_min": "0.5",
+          "scale_max": "1.5",
+          "scale_curve": "SubResource(\"CurveTexture_7ha0j\")",
+          "color_initial_ramp": "SubResource(\"GradientTexture1D_wpgrv\")",
+          "alpha_curve": "SubResource(\"CurveTexture_8khmy\")"
+        }
+      }
+    },
+    {
+      "name": "Bits",
+      "particle_type": "GPUParticles3D",
+      "amount": 4,
+      "lifetime": 2.0,
+      "one_shot": true,
+      "explosiveness": 1.0,
+      "emitting": false,
+      "draw_pass_mesh": "SphereMesh",
+      "draw_pass_props": {
+        "radius": "0.05",
+        "height": "0.2",
+        "radial_segments": "16",
+        "rings": "8"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": "Vector3(0, 1, 0)",
+        "spread": null,
+        "gravity": null,
+        "initial_velocity_min": "7.0",
+        "initial_velocity_max": "12.0",
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": "SubResource(\"CurveTexture_o8jc3\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_m1npc\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "direction": "Vector3(0, 1, 0)",
+          "initial_velocity_min": "7.0",
+          "initial_velocity_max": "12.0",
+          "scale_curve": "SubResource(\"CurveTexture_o8jc3\")",
+          "alpha_curve": "SubResource(\"CurveTexture_m1npc\")",
+          "sub_emitter_mode": "1",
+          "sub_emitter_frequency": "60.0"
+        }
+      }
+    },
+    {
+      "name": "BitsTrail",
+      "particle_type": "GPUParticles3D",
+      "amount": 128,
+      "lifetime": 0.6,
+      "one_shot": false,
+      "explosiveness": 0.0,
+      "emitting": true,
+      "draw_pass_mesh": "QuadMesh",
+      "draw_pass_props": {
+        "size": "Vector2(0.3, 0.3)"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": "0.7",
+        "scale_max": "1.3",
+        "scale_curve": "SubResource(\"CurveTexture_ju5h0\")",
+        "color_ramp": null,
+        "color_initial_ramp": "SubResource(\"GradientTexture1D_m8jj7\")",
+        "alpha_curve": "SubResource(\"CurveTexture_vyy3r\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_min": "0.7",
+          "scale_max": "1.3",
+          "scale_curve": "SubResource(\"CurveTexture_ju5h0\")",
+          "color_initial_ramp": "SubResource(\"GradientTexture1D_m8jj7\")",
+          "alpha_curve": "SubResource(\"CurveTexture_vyy3r\")"
+        }
+      }
+    }
+  ],
+  "lifetime": 2.0,
+  "blending": [
+    "normal",
+    "additive"
+  ],
+  "animation": [
+    {
+      "id": "Animation_paar2",
+      "name": "Animation_paar2",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_bcb1d",
+      "name": "main",
+      "length": 2.6,
+      "loop_mode": "1"
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_1ad23",
+      "shader_ref": "ExtResource(\"2_1ad23\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.37254903, 0.10980392, 1)",
+        "emission": "4.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_t6o2j\")",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(0, 0.2)",
+        "noise_shape": "1.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_rdrri",
+      "shader_ref": "ExtResource(\"3_0u4ak\")",
+      "parameters": {
+        "effect_decay": "0.0",
+        "is_particle": "true",
+        "primary_color": "Color(1, 0.37254903, 0.10980392, 1)",
+        "secondary_color": "Color(0.9764706, 0.11764706, 0, 1)",
+        "tertiary_color": "Color(0.13333334, 0.13333334, 0.13333334, 1)",
+        "emission": "4.0",
+        "smoke_texture": "SubResource(\"NoiseTexture2D_m81ve\")",
+        "noise_scale": "Vector2(1, 1)",
+        "extra_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(0, 0.2)",
+        "use_stepped_shading": "true",
+        "shadow_steps": "3.0",
+        "displacement_amount": "0.2",
+        "pole_displacement_amount": "0.0",
+        "normal_texture": "SubResource(\"NoiseTexture2D_khwa3\")"
+      }
+    },
+    {
+      "id": "ShaderMaterial_us3ue",
+      "shader_ref": "ExtResource(\"4_bpqph\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.37254903, 0.10980392, 1)",
+        "secondary_color": "Color(0.9764706, 0.11764706, 0, 1)",
+        "emission": "4.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_t6o2j\")",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(0, 0.2)",
+        "noise_shape": "1.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_r2g2g",
+      "shader_ref": "ExtResource(\"5_tqo15\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.37254903, 0.10980392, 1)",
+        "emission": "4.0",
+        "effect_decay": "0.0",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(0, 0.2)",
+        "noise_shape": "1.0",
+        "streak_amount": "7.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_t6o2j\")"
+      }
+    },
+    {
+      "id": "ShaderMaterial_v21uj",
+      "shader_ref": "ExtResource(\"6_wqpyr\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.37254903, 0.10980392, 1)",
+        "secondary_color": "Color(0.9764706, 0.11764706, 0, 1)",
+        "emission": "4.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_t6o2j\")",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(0, 0.2)"
+      }
+    },
+    {
+      "id": "ShaderMaterial_6jr84",
+      "shader_ref": "ExtResource(\"7_ughyj\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.37254903, 0.10980392, 1)",
+        "secondary_color": "Color(0.9764706, 0.11764706, 0, 1)",
+        "emission": "4.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_h03n3",
+      "shader_ref": "ExtResource(\"8_rdrri\")",
+      "parameters": {
+        "tertiary_color": "Color(0.13333334, 0.13333334, 0.13333334, 1)",
+        "noise_texture": "SubResource(\"NoiseTexture2D_t6o2j\")"
+      }
+    }
+  ],
+  "lights": [
+    {
+      "name": "VFXOmniLightBB",
+      "type": "OmniLight3D",
+      "props": {
+        "transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)",
+        "light_color": "Color(1, 0.37254903, 0.10980392, 1)",
+        "light_energy": "0.0",
+        "light_indirect_energy": "0.0",
+        "light_volumetric_fog_energy": "0.0",
+        "omni_range": "10.0",
+        "script": "ExtResource(\"9_n1577\")",
+        "light_mult": "0.0",
+        "vfx_light_energy": "10.0",
+        "metadata/_custom_type_script": "\"uid://bwmucxp58uvvt\""
+      }
+    }
+  ],
+  "dependencies": {
+    "scripts": [
+      "ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/ExplosionFX/script/VFXExplosionBB.gd",
+      "ExplosionFXFree/ExplosionFXFree/assets/BinbunVFX_Vol2/shared/script/VFXOmniLightBB.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.Points",
+    "THREE.BufferGeometry",
+    "THREE.ShaderMaterial",
+    "THREE.InstancedMesh",
+    "Custom Timeline/Tween Controller",
+    "THREE.PointLight"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

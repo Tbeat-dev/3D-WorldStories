@@ -1,0 +1,227 @@
+{
+  "id": "slash_002",
+  "name": "vfx_blank_slash",
+  "category": "slash",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/effects/slash/vfx_blank_slash.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_blank_slash_noise_1.png",
+    "textures/vfx/generated_luts/vfx_blank_slash_curve_1.png",
+    "textures/vfx/generated_luts/vfx_blank_slash_curve_2.png",
+    "textures/vfx/generated_luts/vfx_blank_slash_gradient_1.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_epw6m",
+      "path": "textures/vfx/generated_luts/vfx_blank_slash_noise_1.png"
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_udatb",
+      "path": "textures/vfx/generated_luts/vfx_blank_slash_curve_1.png",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.3,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_orv7q",
+      "path": "textures/vfx/generated_luts/vfx_blank_slash_curve_2.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_qblc5",
+      "path": "textures/vfx/generated_luts/vfx_blank_slash_gradient_1.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/slash.gdshader",
+      "threejs_vertex": "vfx/shaders/battlefx_slash.vert.glsl",
+      "threejs_fragment": "vfx/shaders/battlefx_slash.frag.glsl",
+      "shader_config": "vfx/shaders/battlefx_slash.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/attack_particles.gdshader",
+      "threejs_vertex": "vfx/shaders/battlefx_attack_particles.vert.glsl",
+      "threejs_fragment": "vfx/shaders/battlefx_attack_particles.frag.glsl",
+      "shader_config": "vfx/shaders/battlefx_attack_particles.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "additive"
+    }
+  ],
+  "particle_type": [
+    "GPUParticles3D"
+  ],
+  "particle_emitters": [
+    {
+      "name": "Particles",
+      "particle_type": "GPUParticles3D",
+      "amount": 16,
+      "lifetime": 1.0,
+      "one_shot": false,
+      "explosiveness": 0.0,
+      "emitting": true,
+      "draw_pass_mesh": "QuadMesh",
+      "draw_pass_props": {
+        "size": "Vector2(2, 3)",
+        "orientation": "0"
+      },
+      "process_material": {
+        "emission_shape": "1",
+        "direction": "Vector3(-1, 0, 0)",
+        "spread": "0.0",
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": "4.0",
+        "initial_velocity_max": "8.0",
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": "SubResource(\"CurveTexture_rhydk\")",
+        "color_ramp": null,
+        "color_initial_ramp": "SubResource(\"GradientTexture1D_cksi3\")",
+        "alpha_curve": "SubResource(\"CurveTexture_cksi3\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "emission_shape_scale": "Vector3(1, 0.1, 1)",
+          "emission_shape": "1",
+          "emission_sphere_radius": "1.0",
+          "direction": "Vector3(-1, 0, 0)",
+          "spread": "0.0",
+          "initial_velocity_min": "4.0",
+          "initial_velocity_max": "8.0",
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_curve": "SubResource(\"CurveTexture_rhydk\")",
+          "color_initial_ramp": "SubResource(\"GradientTexture1D_cksi3\")",
+          "alpha_curve": "SubResource(\"CurveTexture_cksi3\")"
+        }
+      }
+    }
+  ],
+  "lifetime": 1.0,
+  "blending": [
+    "normal",
+    "additive"
+  ],
+  "animation": [
+    {
+      "id": "Animation_ay6cf",
+      "name": "Animation_ay6cf",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_q6c3c",
+      "name": "close",
+      "length": null,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_to6d6",
+      "name": "open",
+      "length": null,
+      "loop_mode": null
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_ru4ri",
+      "shader_ref": "ExtResource(\"2_4n718\")",
+      "parameters": {
+        "effect_decay": "0.0",
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(0.36862746, 0.36862746, 0.36862746, 1)",
+        "tertiary_color": "Color(0.078431375, 0.078431375, 0.078431375, 1)",
+        "emission": "2.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_2abg5\")",
+        "noise_scale": "Vector2(0.5, 1)",
+        "noise_scroll": "Vector2(0.5, 0)",
+        "noise_shape": "1.0",
+        "pulse_frequency": "1.0",
+        "pulse_amount": "0.6",
+        "edge_position": "0.05",
+        "edge_hardness": "0.8"
+      }
+    },
+    {
+      "id": "ShaderMaterial_ne1fm",
+      "shader_ref": "ExtResource(\"3_pvdul\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(0.36862746, 0.36862746, 0.36862746, 1)",
+        "tertiary_color": "Color(0.078431375, 0.078431375, 0.078431375, 1)",
+        "emission": "2.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_2abg5\")",
+        "noise_scale": "Vector2(0.5, 1)",
+        "noise_scroll": "Vector2(0.5, 0)",
+        "noise_shape": "1.0",
+        "align_noise": "true",
+        "use_icon": "false",
+        "edge_position": "0.05",
+        "edge_hardness": "0.8"
+      }
+    }
+  ],
+  "lights": null,
+  "dependencies": {
+    "scripts": [
+      "BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/script/VFXBattleSlash.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.Points",
+    "THREE.BufferGeometry",
+    "THREE.ShaderMaterial",
+    "THREE.Mesh",
+    "Custom Timeline/Tween Controller"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

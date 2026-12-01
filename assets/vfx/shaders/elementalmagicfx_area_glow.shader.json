@@ -1,0 +1,103 @@
+{
+  "source_gdshader": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/shader/area_glow.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0,0.8,0.2)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0,0.4,0.1)"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color = vec3(0.6,0.1,0.05)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "color_curve",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(2.0, 1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(0.1, 0.3)"
+    },
+    {
+      "type": "float",
+      "name": "shape_curve",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "grow_amount",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.05) = 1.0"
+    },
+    {
+      "type": "float",
+      "name": "stepped_animation",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.05) = 0.0"
+    },
+    {
+      "type": "float",
+      "name": "animation_steps",
+      "hint_or_default": "= 20.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.2"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "emission",
+      "color_curve",
+      "noise_texture",
+      "noise_scale",
+      "noise_scroll",
+      "shape_curve",
+      "grow_amount",
+      "stepped_animation",
+      "animation_steps",
+      "edge_hardness",
+      "edge_position"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "source_gdshader": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/shader/zap.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "float",
+      "name": "noise_strength",
+      "hint_or_default": "= 0.4"
+    },
+    {
+      "type": "float",
+      "name": "frequency",
+      "hint_or_default": "= 0.4"
+    },
+    {
+      "type": "float",
+      "name": "amplitude",
+      "hint_or_default": "= 0.4"
+    },
+    {
+      "type": "int",
+      "name": "zap_shape",
+      "hint_or_default": ": hint_range(1, 3, 1) = 1"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "noise_texture",
+      "noise_scale",
+      "noise_strength",
+      "frequency",
+      "amplitude",
+      "zap_shape"
+    ]
+  }
+}

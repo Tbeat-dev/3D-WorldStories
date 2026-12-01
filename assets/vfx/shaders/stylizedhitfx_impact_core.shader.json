@@ -1,0 +1,115 @@
+{
+  "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/impact_core.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded"
+  ],
+  "uses_depth_buffer": true,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0, 0.8, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "emission_mult",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "bool",
+      "name": "alpha_as_factor",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "grow_factor",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "streak_amount",
+      "hint_or_default": "= 7.0"
+    },
+    {
+      "type": "float",
+      "name": "clearance",
+      "hint_or_default": "= 0.0"
+    },
+    {
+      "type": "float",
+      "name": "variance_amplitude",
+      "hint_or_default": "= 10.0"
+    },
+    {
+      "type": "float",
+      "name": "variance_strength",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.1"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "bool",
+      "name": "proximity_fade",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "proximity_fade_distance",
+      "hint_or_default": ": hint_range(0.0, 8.0, 0.1) = 0.5"
+    },
+    {
+      "type": "sampler2D",
+      "name": "depth_texture",
+      "hint_or_default": ": hint_depth_texture, repeat_disable, filter_nearest"
+    },
+    {
+      "type": "bool",
+      "name": "billboard",
+      "hint_or_default": "= false"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": true,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "emission_mult",
+      "alpha_as_factor",
+      "grow_factor",
+      "streak_amount",
+      "clearance",
+      "variance_amplitude",
+      "variance_strength",
+      "edge_hardness",
+      "edge_position",
+      "proximity_fade",
+      "proximity_fade_distance",
+      "depth_texture",
+      "billboard"
+    ]
+  }
+}

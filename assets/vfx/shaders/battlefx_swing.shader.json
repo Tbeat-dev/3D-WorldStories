@@ -1,0 +1,92 @@
+{
+  "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/swing.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded",
+    "cull_disabled"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(0.5, 0.0)"
+    },
+    {
+      "type": "float",
+      "name": "noise_shape",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "swing_center",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.9"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.1"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.8"
+    },
+    {
+      "type": "float",
+      "name": "swing_factor",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.DoubleSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "emission",
+      "noise_texture",
+      "noise_scale",
+      "noise_scroll",
+      "noise_shape",
+      "swing_center",
+      "edge_position",
+      "edge_hardness",
+      "swing_factor"
+    ]
+  }
+}

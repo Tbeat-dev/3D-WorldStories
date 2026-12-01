@@ -1,0 +1,681 @@
+{
+  "id": "lightning_002",
+  "name": "vfx_zap_lightning_01",
+  "category": "lightning",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/effects/zap/vfx_zap_lightning_01.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_noise_1.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_noise_2.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_1.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_2.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_3.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_4.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_5.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_6.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_7.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_8.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_1.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_2.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_3.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_4.png",
+    "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_5.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_ajfs3",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_noise_1.png"
+    },
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_bshxf",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_noise_2.png"
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_bshxf",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_1.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_cyodw",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_2.png",
+      "points": [
+        [
+          0.0,
+          0.37078655
+        ],
+        [
+          0.7,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_1evaf",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_3.png",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1e-05,
+          0.6
+        ],
+        [
+          0.4747899,
+          0.7415731
+        ],
+        [
+          0.5630251,
+          0.8764045
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_lrany",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_4.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_n73ls",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_5.png",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_ajqby",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_6.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.7,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_a7p6y",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_7.png",
+      "points": [
+        [
+          0.0,
+          0.8089888
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_m52c3",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_curve_8.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_trd8c",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_1.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_cyodw",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_2.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_bshxf",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_3.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_n73ls",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_4.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_1evaf",
+      "path": "textures/vfx/generated_luts/vfx_zap_lightning_01_gradient_5.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            0.95686275,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/shader/zap.gdshader",
+      "threejs_vertex": "vfx/shaders/electricfx_zap.vert.glsl",
+      "threejs_fragment": "vfx/shaders/electricfx_zap.frag.glsl",
+      "shader_config": "vfx/shaders/electricfx_zap.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/shader/ground_impact.gdshader",
+      "threejs_vertex": "vfx/shaders/electricfx_ground_impact.vert.glsl",
+      "threejs_fragment": "vfx/shaders/electricfx_ground_impact.frag.glsl",
+      "shader_config": "vfx/shaders/electricfx_ground_impact.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/shader/impact_sphere.gdshader",
+      "threejs_vertex": "vfx/shaders/electricfx_impact_sphere.vert.glsl",
+      "threejs_fragment": "vfx/shaders/electricfx_impact_sphere.frag.glsl",
+      "shader_config": "vfx/shaders/electricfx_impact_sphere.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/shader/glow.gdshader",
+      "threejs_vertex": "vfx/shaders/electricfx_glow.vert.glsl",
+      "threejs_fragment": "vfx/shaders/electricfx_glow.frag.glsl",
+      "shader_config": "vfx/shaders/electricfx_glow.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/shader/ground_streaks.gdshader",
+      "threejs_vertex": "vfx/shaders/electricfx_ground_streaks.vert.glsl",
+      "threejs_fragment": "vfx/shaders/electricfx_ground_streaks.frag.glsl",
+      "shader_config": "vfx/shaders/electricfx_ground_streaks.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    }
+  ],
+  "particle_type": [
+    "GPUParticles3D"
+  ],
+  "particle_emitters": [
+    {
+      "name": "Zap",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.6,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "CylinderMesh",
+      "draw_pass_props": {
+        "top_radius": "0.1",
+        "bottom_radius": "0.05",
+        "height": "6.0",
+        "radial_segments": "8",
+        "rings": "64",
+        "cap_top": "false",
+        "cap_bottom": "false"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": null,
+        "color_ramp": null,
+        "color_initial_ramp": "SubResource(\"GradientTexture1D_dtg77\")",
+        "alpha_curve": "SubResource(\"CurveTexture_lvywu\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "gravity": "Vector3(0, 0, 0)",
+          "color_initial_ramp": "SubResource(\"GradientTexture1D_dtg77\")",
+          "alpha_curve": "SubResource(\"CurveTexture_lvywu\")"
+        }
+      }
+    },
+    {
+      "name": "ZapExtra",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.6,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "CylinderMesh",
+      "draw_pass_props": {
+        "top_radius": "0.4",
+        "bottom_radius": "0.1",
+        "height": "6.0",
+        "radial_segments": "8",
+        "rings": "64",
+        "cap_top": "false",
+        "cap_bottom": "false"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": null,
+        "color_ramp": null,
+        "color_initial_ramp": "SubResource(\"GradientTexture1D_fwsx6\")",
+        "alpha_curve": "SubResource(\"CurveTexture_4wg5q\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "gravity": "Vector3(0, 0, 0)",
+          "color_initial_ramp": "SubResource(\"GradientTexture1D_fwsx6\")",
+          "alpha_curve": "SubResource(\"CurveTexture_4wg5q\")"
+        }
+      }
+    },
+    {
+      "name": "ZapImpact",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.4,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "PlaneMesh",
+      "draw_pass_props": {
+        "size": "Vector2(4, 4)"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": null,
+        "color_ramp": null,
+        "color_initial_ramp": "SubResource(\"GradientTexture1D_08mav\")",
+        "alpha_curve": "SubResource(\"CurveTexture_ju5t0\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "gravity": "Vector3(0, 0, 0)",
+          "color_initial_ramp": "SubResource(\"GradientTexture1D_08mav\")",
+          "alpha_curve": "SubResource(\"CurveTexture_ju5t0\")"
+        }
+      }
+    },
+    {
+      "name": "ZapSphere",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.6,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "SphereMesh",
+      "draw_pass_props": {
+        "radius": "0.7",
+        "height": "1.4"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": "SubResource(\"CurveTexture_xawhh\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_ryan7\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_curve": "SubResource(\"CurveTexture_xawhh\")",
+          "alpha_curve": "SubResource(\"CurveTexture_ryan7\")"
+        }
+      }
+    },
+    {
+      "name": "ZapGlow",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.6,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "SphereMesh",
+      "draw_pass_props": {
+        "radius": "0.3",
+        "height": "0.6"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": "SubResource(\"CurveTexture_onoj2\")",
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_vyt4k\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "gravity": "Vector3(0, 0, 0)",
+          "scale_curve": "SubResource(\"CurveTexture_onoj2\")",
+          "alpha_curve": "SubResource(\"CurveTexture_vyt4k\")"
+        }
+      }
+    },
+    {
+      "name": "ZapStreaks",
+      "particle_type": "GPUParticles3D",
+      "amount": 1,
+      "lifetime": 0.4,
+      "one_shot": true,
+      "explosiveness": 0.0,
+      "emitting": false,
+      "draw_pass_mesh": "CylinderMesh",
+      "draw_pass_props": {
+        "top_radius": "1.4",
+        "bottom_radius": "0.2",
+        "height": "0.6",
+        "cap_top": "false",
+        "cap_bottom": "false"
+      },
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 0, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": null,
+        "color_ramp": null,
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_q6r6k\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": null,
+        "raw_props": {
+          "emission_shape_offset": "Vector3(0, 0.3, 0)",
+          "gravity": "Vector3(0, 0, 0)",
+          "alpha_curve": "SubResource(\"CurveTexture_q6r6k\")"
+        }
+      }
+    }
+  ],
+  "lifetime": 0.6,
+  "blending": [
+    "normal"
+  ],
+  "animation": [
+    {
+      "id": "Animation_1evaf",
+      "name": "Animation_1evaf",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_cyodw",
+      "name": "main",
+      "length": 1.4,
+      "loop_mode": null
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_cyodw",
+      "shader_ref": "ExtResource(\"2_060of\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(0, 0.84313726, 1, 1)",
+        "noise_texture": "SubResource(\"NoiseTexture2D_m52c3\")",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_strength": "0.4",
+        "frequency": "0.5",
+        "amplitude": "0.4",
+        "zap_shape": "1"
+      }
+    },
+    {
+      "id": "ShaderMaterial_n73ls",
+      "shader_ref": "ExtResource(\"3_m52c3\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(0, 0.84313726, 1, 1)",
+        "emission": "4.0",
+        "impact_frequency": "4.0",
+        "grow_amount": "0.6999999843536",
+        "edge_hardness": "0.5",
+        "edge_position": "0.5"
+      }
+    },
+    {
+      "id": "ShaderMaterial_lrany",
+      "shader_ref": "ExtResource(\"4_lvywu\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "emission": "4.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_m52c3\")",
+        "noise_scale": "Vector2(1, 1)",
+        "edge_hardness": "0.5"
+      }
+    },
+    {
+      "id": "ShaderMaterial_ajqby",
+      "shader_ref": "ExtResource(\"5_dtg77\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(0, 0.84313726, 1, 1)",
+        "emission": "2.0",
+        "exponent": "4.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_lvywu",
+      "shader_ref": "ExtResource(\"6_m52c3\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "emission": "4.0",
+        "streaks_frequency": "8.0",
+        "edge_hardness": "0.5",
+        "edge_position": "0.5"
+      }
+    }
+  ],
+  "lights": [
+    {
+      "name": "VFXOmniLightBB",
+      "type": "OmniLight3D",
+      "props": {
+        "transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)",
+        "light_color": "Color(0, 0.84313726, 1, 1)",
+        "light_energy": "0.0",
+        "script": "ExtResource(\"6_060of\")",
+        "light_mult": "0.0",
+        "metadata/_custom_type_script": "\"uid://bwmucxp58uvvt\""
+      }
+    }
+  ],
+  "dependencies": {
+    "scripts": [
+      "ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/ElectricFX/script/VFXZapBB.gd",
+      "ElectricFXFree/ElectricFXFree/assets/BinbunVFX_Vol2/shared/script/VFXOmniLightBB.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.InstancedMesh",
+    "THREE.ShaderMaterial",
+    "Custom Timeline/Tween Controller",
+    "THREE.PointLight"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

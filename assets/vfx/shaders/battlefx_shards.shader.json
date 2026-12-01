@@ -1,0 +1,91 @@
+{
+  "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/shards.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "float",
+      "name": "effect_decay",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "bool",
+      "name": "use_tertiary",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "float",
+      "name": "noise_twist",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "noise_shape",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "shard_bumpyness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.1) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "shard_sharpness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.1) = 1.0"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "effect_decay",
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "emission",
+      "use_tertiary",
+      "noise_texture",
+      "noise_scale",
+      "noise_twist",
+      "noise_shape",
+      "shard_bumpyness",
+      "shard_sharpness"
+    ]
+  }
+}

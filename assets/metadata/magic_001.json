@@ -1,0 +1,298 @@
+{
+  "id": "magic_001",
+  "name": "vfx_fire_area_01",
+  "category": "magic",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/effects/area/vfx_fire_area_01.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_fire_area_01_noise_1.png",
+    "textures/vfx/generated_luts/vfx_fire_area_01_noise_2.png",
+    "textures/vfx/generated_luts/vfx_fire_area_01_curve_1.png",
+    "textures/vfx/generated_luts/vfx_fire_area_01_curve_2.png",
+    "textures/vfx/generated_luts/vfx_fire_area_01_gradient_1.png",
+    "textures/vfx/generated_luts/vfx_fire_area_01_gradient_2.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_gkq0k",
+      "path": "textures/vfx/generated_luts/vfx_fire_area_01_noise_1.png"
+    },
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_a7h4e",
+      "path": "textures/vfx/generated_luts/vfx_fire_area_01_noise_2.png"
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_wgc57",
+      "path": "textures/vfx/generated_luts/vfx_fire_area_01_curve_1.png",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.29357797,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_d6baw",
+      "path": "textures/vfx/generated_luts/vfx_fire_area_01_curve_2.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.50853664
+        ]
+      ]
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_uyhsj",
+      "path": "textures/vfx/generated_luts/vfx_fire_area_01_gradient_1.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          0.66134185,
+          0.7316294,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_wgc57",
+      "path": "textures/vfx/generated_luts/vfx_fire_area_01_gradient_2.png",
+      "gradient": {
+        "offsets": [
+          0.38538206,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/shader/area_ground.gdshader",
+      "threejs_vertex": "vfx/shaders/elementalmagicfx_area_ground.vert.glsl",
+      "threejs_fragment": "vfx/shaders/elementalmagicfx_area_ground.frag.glsl",
+      "shader_config": "vfx/shaders/elementalmagicfx_area_ground.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/shader/area_glow.gdshader",
+      "threejs_vertex": "vfx/shaders/elementalmagicfx_area_glow.vert.glsl",
+      "threejs_fragment": "vfx/shaders/elementalmagicfx_area_glow.frag.glsl",
+      "shader_config": "vfx/shaders/elementalmagicfx_area_glow.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/shader/projectile_particles.gdshader",
+      "threejs_vertex": "vfx/shaders/elementalmagicfx_projectile_particles.vert.glsl",
+      "threejs_fragment": "vfx/shaders/elementalmagicfx_projectile_particles.frag.glsl",
+      "shader_config": "vfx/shaders/elementalmagicfx_projectile_particles.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "additive"
+    }
+  ],
+  "particle_type": [
+    "GPUParticles3D"
+  ],
+  "particle_emitters": [
+    {
+      "name": "Particles",
+      "particle_type": "GPUParticles3D",
+      "amount": 64,
+      "lifetime": 2.0,
+      "one_shot": false,
+      "explosiveness": 0.0,
+      "emitting": true,
+      "draw_pass_mesh": "QuadMesh",
+      "draw_pass_props": {
+        "size": "Vector2(0.3, 0.6)"
+      },
+      "process_material": {
+        "emission_shape": "6",
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 1, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": "0.7",
+        "scale_max": "1.5",
+        "scale_curve": "SubResource(\"CurveTexture_1mtwa\")",
+        "color_ramp": "SubResource(\"GradientTexture1D_pye61\")",
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_0h2o6\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": "true",
+        "raw_props": {
+          "particle_flag_align_y": "true",
+          "particle_flag_rotate_y": "true",
+          "emission_shape": "6",
+          "emission_ring_axis": "Vector3(0, 1, 0)",
+          "emission_ring_height": "0.1",
+          "emission_ring_radius": "1.4",
+          "emission_ring_inner_radius": "1.4",
+          "emission_ring_cone_angle": "90.0",
+          "angle_min": "-720.0",
+          "angle_max": "720.0",
+          "gravity": "Vector3(0, 1, 0)",
+          "scale_min": "0.7",
+          "scale_max": "1.5",
+          "scale_curve": "SubResource(\"CurveTexture_1mtwa\")",
+          "color_ramp": "SubResource(\"GradientTexture1D_pye61\")",
+          "alpha_curve": "SubResource(\"CurveTexture_0h2o6\")"
+        }
+      }
+    }
+  ],
+  "lifetime": 2.0,
+  "blending": [
+    "normal",
+    "additive"
+  ],
+  "animation": [
+    {
+      "id": "Animation_a7h4e",
+      "name": "Animation_a7h4e",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_rst71",
+      "name": "close",
+      "length": 0.7,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_mgayr",
+      "name": "open",
+      "length": 0.7,
+      "loop_mode": null
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_wgc57",
+      "shader_ref": "ExtResource(\"1_mgayr\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.8, 0.2, 1)",
+        "secondary_color": "Color(1, 0.4, 0.101960786, 1)",
+        "tertiary_color": "Color(0.6, 0.101960786, 0.050980393, 1)",
+        "emission": "3.0",
+        "color_curve": "1.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_rst71\")",
+        "noise_scale": "Vector2(2, 1)",
+        "noise_scroll": "Vector2(0.1, 0.3)",
+        "grow_amount": "1.0",
+        "edge_hardness": "0.0",
+        "edge_position": "0.2",
+        "gradient_texture": "SubResource(\"GradientTexture2D_a7h4e\")"
+      }
+    },
+    {
+      "id": "ShaderMaterial_uyhsj",
+      "shader_ref": "ExtResource(\"2_a7h4e\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.8, 0.2, 1)",
+        "secondary_color": "Color(1, 0.4, 0.101960786, 1)",
+        "tertiary_color": "Color(0.6, 0.101960786, 0.050980393, 1)",
+        "emission": "3.0",
+        "color_curve": "1.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_rst71\")",
+        "noise_scale": "Vector2(2, 1)",
+        "noise_scroll": "Vector2(0.1, 0.3)",
+        "shape_curve": "1.0",
+        "grow_amount": "1.0",
+        "stepped_animation": "0.0",
+        "animation_steps": "20.0",
+        "edge_hardness": "0.0",
+        "edge_position": "0.2"
+      }
+    },
+    {
+      "id": "ShaderMaterial_d6baw",
+      "shader_ref": "ExtResource(\"3_rst71\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.8, 0.2, 1)",
+        "secondary_color": "Color(1, 0.4, 0.101960786, 1)",
+        "tertiary_color": "Color(0.6, 0.101960786, 0.050980393, 1)",
+        "noise_texture": "SubResource(\"NoiseTexture2D_rst71\")",
+        "noise_scale": "Vector2(2, 1)",
+        "use_icon": "false"
+      }
+    }
+  ],
+  "lights": null,
+  "dependencies": {
+    "scripts": [
+      "ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/script/VFXElementalAreaBB.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.Points",
+    "THREE.BufferGeometry",
+    "THREE.ShaderMaterial",
+    "THREE.Mesh",
+    "Custom Timeline/Tween Controller"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

@@ -1,0 +1,258 @@
+{
+  "id": "fire_001",
+  "name": "vfx_basic_fire_01",
+  "category": "fire",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/effects/fire/vfx_basic_fire_01.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_basic_fire_01_noise_1.png",
+    "textures/vfx/generated_luts/vfx_basic_fire_01_noise_2.png",
+    "textures/vfx/generated_luts/vfx_basic_fire_01_curve_1.png",
+    "textures/vfx/generated_luts/vfx_basic_fire_01_curve_2.png",
+    "textures/vfx/generated_luts/vfx_basic_fire_01_curve_3.png",
+    "textures/vfx/generated_luts/vfx_basic_fire_01_gradient_1.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_wbfbh",
+      "path": "textures/vfx/generated_luts/vfx_basic_fire_01_noise_1.png"
+    },
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_7rtvu",
+      "path": "textures/vfx/generated_luts/vfx_basic_fire_01_noise_2.png"
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_a1vpq",
+      "path": "textures/vfx/generated_luts/vfx_basic_fire_01_curve_1.png",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.047619045,
+          1.0
+        ],
+        [
+          0.43119267,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_1aiyq",
+      "path": "textures/vfx/generated_luts/vfx_basic_fire_01_curve_2.png",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "kind": "curve_lut",
+      "source_id": "Curve_m3gkq",
+      "path": "textures/vfx/generated_luts/vfx_basic_fire_01_curve_3.png",
+      "points": [
+        [
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "kind": "gradient_lut",
+      "source_id": "Gradient_a1vpq",
+      "path": "textures/vfx/generated_luts/vfx_basic_fire_01_gradient_1.png",
+      "gradient": {
+        "offsets": [
+          0.0,
+          1.0
+        ],
+        "colors": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/shader/fire_particle.gdshader",
+      "threejs_vertex": "vfx/shaders/flamefx_fire_particle.vert.glsl",
+      "threejs_fragment": "vfx/shaders/flamefx_fire_particle.frag.glsl",
+      "shader_config": "vfx/shaders/flamefx_fire_particle.shader.json",
+      "uses_depth_buffer": true,
+      "blending": "alpha_mix"
+    },
+    {
+      "source_gdshader": "VFX/FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/shader/fire_core.gdshader",
+      "threejs_vertex": "vfx/shaders/flamefx_fire_core.vert.glsl",
+      "threejs_fragment": "vfx/shaders/flamefx_fire_core.frag.glsl",
+      "shader_config": "vfx/shaders/flamefx_fire_core.shader.json",
+      "uses_depth_buffer": true,
+      "blending": "alpha_mix"
+    }
+  ],
+  "particle_type": [
+    "GPUParticles3D"
+  ],
+  "particle_emitters": [
+    {
+      "name": "Particles",
+      "particle_type": "GPUParticles3D",
+      "amount": 32,
+      "lifetime": 1.0,
+      "one_shot": false,
+      "explosiveness": 0.0,
+      "emitting": true,
+      "draw_pass_mesh": "QuadMesh",
+      "draw_pass_props": {},
+      "process_material": {
+        "emission_shape": null,
+        "direction": null,
+        "spread": null,
+        "gravity": "Vector3(0, 4, 0)",
+        "initial_velocity_min": null,
+        "initial_velocity_max": null,
+        "scale_min": null,
+        "scale_max": null,
+        "scale_curve": "SubResource(\"CurveTexture_48kqq\")",
+        "color_ramp": "SubResource(\"GradientTexture1D_dj6rn\")",
+        "color_initial_ramp": null,
+        "alpha_curve": "SubResource(\"CurveTexture_0wteg\")",
+        "angular_velocity_min": null,
+        "angular_velocity_max": null,
+        "particle_flag_rotate_y": "true",
+        "raw_props": {
+          "particle_flag_rotate_y": "true",
+          "velocity_limit_curve": "SubResource(\"CurveTexture_qu846\")",
+          "gravity": "Vector3(0, 4, 0)",
+          "scale_curve": "SubResource(\"CurveTexture_48kqq\")",
+          "color_ramp": "SubResource(\"GradientTexture1D_dj6rn\")",
+          "alpha_curve": "SubResource(\"CurveTexture_0wteg\")"
+        }
+      }
+    }
+  ],
+  "lifetime": 1.0,
+  "blending": [
+    "alpha_mix"
+  ],
+  "animation": [
+    {
+      "id": "Animation_exy6d",
+      "name": "Animation_exy6d",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_fpgep",
+      "name": "close",
+      "length": 0.5,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_m3gkq",
+      "name": "open",
+      "length": 0.4,
+      "loop_mode": null
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_1aiyq",
+      "shader_ref": "ExtResource(\"2_m3gkq\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.7176471, 0.2901961, 1)",
+        "secondary_color": "Color(0.6862745, 0, 0.18039216, 1)",
+        "emission": "6.0",
+        "color_curve": "1.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_puc2w\")",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(0, 1)",
+        "flame_density": "0.5",
+        "flame_direction": "Vector3(0, 1, 0)",
+        "wobble_amount": "0.0",
+        "wobble_frequency": "12.0",
+        "wobble_scroll": "4.0",
+        "edge_hardness": "0.9",
+        "edge_position": "0.2",
+        "proximity_fade": "true",
+        "proximity_fade_distance": "0.2",
+        "effect_amount": "0.999999977648",
+        "speed_scale": "1.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_f13ep",
+      "shader_ref": "ExtResource(\"3_exy6d\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.7176471, 0.2901961, 1)",
+        "secondary_color": "Color(0.6862745, 0, 0.18039216, 1)",
+        "emission": "6.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_puc2w\")",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(0, 1)",
+        "flame_scale": "Vector2(1, 1)",
+        "edge_hardness": "0.9",
+        "edge_position": "0.2",
+        "proximity_fade": "true",
+        "proximity_fade_distance": "0.2",
+        "effect_amount": "0.999999977648",
+        "speed_scale": "1.0"
+      }
+    }
+  ],
+  "lights": [
+    {
+      "name": "OmniLight3D",
+      "type": "OmniLight3D",
+      "props": {
+        "light_color": "Color(1, 0.7176471, 0.2901961, 1)",
+        "light_energy": "5.0",
+        "script": "ExtResource(\"4_m3gkq\")"
+      }
+    }
+  ],
+  "dependencies": {
+    "scripts": [
+      "FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/script/VFXFireBB.gd",
+      "FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/shared/script/VFXOmniLightBB.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.Points",
+    "THREE.BufferGeometry",
+    "THREE.ShaderMaterial",
+    "THREE.Mesh",
+    "Custom Timeline/Tween Controller",
+    "THREE.PointLight"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

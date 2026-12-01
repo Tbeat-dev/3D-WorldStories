@@ -1,0 +1,106 @@
+{
+  "id": "slash_001",
+  "name": "vfx_blank_claw",
+  "category": "slash",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/effects/claw/vfx_blank_claw.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_blank_claw_noise_1.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_epw6m",
+      "path": "textures/vfx/generated_luts/vfx_blank_claw_noise_1.png"
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/swing.gdshader",
+      "threejs_vertex": "vfx/shaders/battlefx_swing.vert.glsl",
+      "threejs_fragment": "vfx/shaders/battlefx_swing.frag.glsl",
+      "shader_config": "vfx/shaders/battlefx_swing.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    },
+    {
+      "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/claw.gdshader",
+      "threejs_vertex": "vfx/shaders/battlefx_claw.vert.glsl",
+      "threejs_fragment": "vfx/shaders/battlefx_claw.frag.glsl",
+      "shader_config": "vfx/shaders/battlefx_claw.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    }
+  ],
+  "particle_type": null,
+  "particle_emitters": [],
+  "lifetime": 0.6,
+  "blending": [
+    "normal"
+  ],
+  "animation": [
+    {
+      "id": "Animation_tg7e8",
+      "name": "Animation_tg7e8",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_648cl",
+      "name": "main",
+      "length": 0.6,
+      "loop_mode": "1"
+    },
+    {
+      "id": "Animation_m33aw",
+      "name": "stop",
+      "length": 0.001,
+      "loop_mode": null
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_uff4t",
+      "shader_ref": "ExtResource(\"1_7br8d\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(0.36862746, 0.36862746, 0.36862746, 1)",
+        "tertiary_color": "Color(0.078431375, 0.078431375, 0.078431375, 1)",
+        "emission": "2.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_2abg5\")",
+        "noise_scale": "Vector2(1, 1)",
+        "noise_scroll": "Vector2(1, 0)",
+        "noise_shape": "1.0",
+        "swing_center": "0.9",
+        "edge_position": "0.05",
+        "edge_hardness": "0.8",
+        "swing_factor": "0.0"
+      }
+    },
+    {
+      "id": "ShaderMaterial_e2xo8",
+      "shader_ref": "ExtResource(\"2_ge86n\")",
+      "parameters": {
+        "primary_color": "Color(1, 1, 1, 1)",
+        "secondary_color": "Color(0.36862746, 0.36862746, 0.36862746, 1)",
+        "emission": "2.0",
+        "claw_factor": "0.0"
+      }
+    }
+  ],
+  "lights": null,
+  "dependencies": {
+    "scripts": [
+      "BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/script/VFXBattleSwingBB.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.Mesh",
+    "THREE.ShaderMaterial",
+    "Custom Timeline/Tween Controller"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

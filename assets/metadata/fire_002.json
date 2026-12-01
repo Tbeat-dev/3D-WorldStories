@@ -1,0 +1,47 @@
+{
+  "id": "fire_002",
+  "name": "basic_fire_overlay_material",
+  "category": "fire",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/effects/overlay/basic_fire_overlay_material.tres",
+  "textures": [
+    "textures/vfx/generated_luts/basic_fire_overlay_material_noise_1.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_jjdut",
+      "path": "textures/vfx/generated_luts/basic_fire_overlay_material_noise_1.png"
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/FlameFXFree/FlameFXFree/assets/BinbunVFX_Vol2/FlameFX/shader/fire_overlay.gdshader",
+      "threejs_vertex": "vfx/shaders/flamefx_fire_overlay.vert.glsl",
+      "threejs_fragment": "vfx/shaders/flamefx_fire_overlay.frag.glsl",
+      "shader_config": "vfx/shaders/flamefx_fire_overlay.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "normal"
+    }
+  ],
+  "particle_type": null,
+  "particle_emitters": [],
+  "lifetime": null,
+  "blending": [
+    "normal"
+  ],
+  "animation": null,
+  "shader_materials": [],
+  "lights": null,
+  "dependencies": {
+    "scripts": [],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "convertible",
+  "threejs_implementation": [
+    "THREE.Mesh",
+    "THREE.ShaderMaterial"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

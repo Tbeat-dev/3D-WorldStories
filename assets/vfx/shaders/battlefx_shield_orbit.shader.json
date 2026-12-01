@@ -1,0 +1,117 @@
+{
+  "source_gdshader": "VFX/BattleFXFree/BattleFXFree/assets/BinbunVFX_Vol2/BattleFX/shader/shield_orbit.gdshader",
+  "blending": "additive",
+  "render_modes": [
+    "unshaded",
+    "cull_disabled",
+    "blend_add"
+  ],
+  "uses_depth_buffer": true,
+  "uniforms": [
+    {
+      "type": "float",
+      "name": "effect_decay",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scroll",
+      "hint_or_default": "= vec2(-0.2, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "noise_twist",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "noise_shape",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "float",
+      "name": "proximity_fade_distance",
+      "hint_or_default": ": hint_range(0.0, 8.0, 0.01) = 2.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "depth_texture",
+      "hint_or_default": ": hint_depth_texture, repeat_disable, filter_nearest"
+    },
+    {
+      "type": "float",
+      "name": "rotation_frequency",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 1.0"
+    },
+    {
+      "type": "float",
+      "name": "rotation_amount",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.AdditiveBlending",
+    "side": "THREE.DoubleSide",
+    "requires_depth_pass": true,
+    "uniforms": [
+      "effect_decay",
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "emission",
+      "noise_texture",
+      "noise_scale",
+      "noise_scroll",
+      "noise_twist",
+      "noise_shape",
+      "edge_position",
+      "edge_hardness",
+      "proximity_fade_distance",
+      "depth_texture",
+      "rotation_frequency",
+      "rotation_amount"
+    ]
+  }
+}

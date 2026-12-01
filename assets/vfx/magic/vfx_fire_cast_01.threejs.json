@@ -1,0 +1,93 @@
+{
+  "id": "magic_002",
+  "name": "vfx_fire_cast_01",
+  "category": "magic",
+  "source_engine": "Godot 4",
+  "source_path": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/effects/cast/vfx_fire_cast_01.tscn",
+  "textures": [
+    "textures/vfx/generated_luts/vfx_fire_cast_01_noise_1.png",
+    "textures/vfx/generated_luts/vfx_fire_cast_01_noise_2.png"
+  ],
+  "generated_luts": [
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_26njc",
+      "path": "textures/vfx/generated_luts/vfx_fire_cast_01_noise_1.png"
+    },
+    {
+      "kind": "procedural_noise",
+      "source_id": "FastNoiseLite_a7h4e",
+      "path": "textures/vfx/generated_luts/vfx_fire_cast_01_noise_2.png"
+    }
+  ],
+  "shader": [
+    {
+      "source_gdshader": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/shader/cast_flare.gdshader",
+      "threejs_vertex": "vfx/shaders/elementalmagicfx_cast_flare.vert.glsl",
+      "threejs_fragment": "vfx/shaders/elementalmagicfx_cast_flare.frag.glsl",
+      "shader_config": "vfx/shaders/elementalmagicfx_cast_flare.shader.json",
+      "uses_depth_buffer": false,
+      "blending": "additive"
+    }
+  ],
+  "particle_type": null,
+  "particle_emitters": [],
+  "lifetime": 0.8,
+  "blending": [
+    "additive"
+  ],
+  "animation": [
+    {
+      "id": "Animation_5b247",
+      "name": "Animation_5b247",
+      "length": 0.001,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_5dgfd",
+      "name": "main",
+      "length": 0.8,
+      "loop_mode": null
+    },
+    {
+      "id": "Animation_5hfv4",
+      "name": "stop",
+      "length": 0.8,
+      "loop_mode": null
+    }
+  ],
+  "shader_materials": [
+    {
+      "id": "ShaderMaterial_orge8",
+      "shader_ref": "ExtResource(\"1_psmsj\")",
+      "parameters": {
+        "primary_color": "Color(1, 0.8, 0.2, 1)",
+        "secondary_color": "Color(1, 0.4, 0.1, 1)",
+        "emission": "4.0",
+        "color_curve": "1.0",
+        "noise_texture": "SubResource(\"NoiseTexture2D_5dgfd\")",
+        "noise_scale": "Vector2(1, 2)",
+        "noise_scroll": "Vector2(0.1, 0.3)",
+        "shape_curve": "1.0",
+        "grow_amount": "0.0",
+        "edge_hardness": "0.5",
+        "edge_position": "0.2"
+      }
+    }
+  ],
+  "lights": null,
+  "dependencies": {
+    "scripts": [
+      "ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/script/VFXElementalCastBB.gd"
+    ],
+    "meshes": [],
+    "missing_external_resources": []
+  },
+  "conversion_status": "requires_reimplementation",
+  "threejs_implementation": [
+    "THREE.Mesh",
+    "THREE.ShaderMaterial",
+    "Custom Timeline/Tween Controller"
+  ],
+  "license": "CC0-1.0 (Binbun3D / BinbunVFX_Vol2)"
+}

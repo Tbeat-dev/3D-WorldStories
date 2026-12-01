@@ -1,0 +1,63 @@
+{
+  "source_gdshader": "VFX/ElementalMagicFXFree/ElementalMagicFXFree/assets/BinbunVFX_Vol2/ElementalMagicFX/shader/projectile_particles.gdshader",
+  "blending": "additive",
+  "render_modes": [
+    "unshaded",
+    "cull_disabled",
+    "blend_add"
+  ],
+  "uses_depth_buffer": false,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0,0.8,0.2)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0,0.4,0.1)"
+    },
+    {
+      "type": "vec3",
+      "name": "tertiary_color",
+      "hint_or_default": ": source_color = vec3(0.6,0.1,0.05)"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(0.4, 0.4)"
+    },
+    {
+      "type": "bool",
+      "name": "use_icon",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "sampler2D",
+      "name": "icon_texture",
+      "hint_or_default": ""
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.AdditiveBlending",
+    "side": "THREE.DoubleSide",
+    "requires_depth_pass": false,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "tertiary_color",
+      "noise_texture",
+      "noise_scale",
+      "use_icon",
+      "icon_texture"
+    ]
+  }
+}

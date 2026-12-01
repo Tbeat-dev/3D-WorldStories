@@ -1,0 +1,97 @@
+{
+  "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/impact_slash.gdshader",
+  "blending": "normal",
+  "render_modes": [
+    "unshaded"
+  ],
+  "uses_depth_buffer": true,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0, 0.6, 0.2)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "float",
+      "name": "emission_mult",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "float",
+      "name": "pinch_amount",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.4"
+    },
+    {
+      "type": "bool",
+      "name": "alpha_as_factor",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "animation_factor",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "vec2",
+      "name": "noise_scale",
+      "hint_or_default": "= vec2(1.0, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.8"
+    },
+    {
+      "type": "bool",
+      "name": "proximity_fade",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "proximity_fade_distance",
+      "hint_or_default": ": hint_range(0.0, 8.0, 0.1) = 0.5"
+    },
+    {
+      "type": "sampler2D",
+      "name": "depth_texture",
+      "hint_or_default": ": hint_depth_texture, repeat_disable, filter_nearest"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.NormalBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": true,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "emission_mult",
+      "pinch_amount",
+      "alpha_as_factor",
+      "animation_factor",
+      "noise_texture",
+      "noise_scale",
+      "edge_hardness",
+      "proximity_fade",
+      "proximity_fade_distance",
+      "depth_texture"
+    ]
+  }
+}

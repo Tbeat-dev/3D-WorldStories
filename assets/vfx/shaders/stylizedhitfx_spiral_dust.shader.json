@@ -1,0 +1,134 @@
+{
+  "source_gdshader": "VFX/HitFXFree/HitFXFree/assets/BinbunVFX_Vol2/StylizedHitFX/shader/spiral_dust.gdshader",
+  "blending": "additive",
+  "render_modes": [
+    "unshaded",
+    "blend_add"
+  ],
+  "uses_depth_buffer": true,
+  "uniforms": [
+    {
+      "type": "vec3",
+      "name": "primary_color",
+      "hint_or_default": ": source_color = vec3(1.0)"
+    },
+    {
+      "type": "vec3",
+      "name": "secondary_color",
+      "hint_or_default": ": source_color = vec3(1.0, 0.8, 0.4)"
+    },
+    {
+      "type": "float",
+      "name": "emission",
+      "hint_or_default": "= 4.0"
+    },
+    {
+      "type": "float",
+      "name": "emission_mult",
+      "hint_or_default": "= 1.0"
+    },
+    {
+      "type": "bool",
+      "name": "alpha_as_factor",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "grow_factor",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "float",
+      "name": "streak_count",
+      "hint_or_default": "= 3.0"
+    },
+    {
+      "type": "float",
+      "name": "streak_twist",
+      "hint_or_default": "= 3.0"
+    },
+    {
+      "type": "float",
+      "name": "streak_exponent",
+      "hint_or_default": ": hint_range(0.5, 6.0, 0.01) = 2.0"
+    },
+    {
+      "type": "float",
+      "name": "streak_scroll",
+      "hint_or_default": "= 3.0"
+    },
+    {
+      "type": "sampler2D",
+      "name": "noise_texture",
+      "hint_or_default": ""
+    },
+    {
+      "type": "float",
+      "name": "noise_scroll",
+      "hint_or_default": "= 0.2"
+    },
+    {
+      "type": "float",
+      "name": "noise_twist",
+      "hint_or_default": "= 2.0"
+    },
+    {
+      "type": "vec2",
+      "name": "spiral_noise_scale",
+      "hint_or_default": "= vec2(1.0)"
+    },
+    {
+      "type": "float",
+      "name": "edge_hardness",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.0"
+    },
+    {
+      "type": "float",
+      "name": "edge_position",
+      "hint_or_default": ": hint_range(0.0, 1.0, 0.01) = 0.5"
+    },
+    {
+      "type": "bool",
+      "name": "proximity_fade",
+      "hint_or_default": "= false"
+    },
+    {
+      "type": "float",
+      "name": "proximity_fade_distance",
+      "hint_or_default": ": hint_range(0.0, 8.0, 0.1) = 0.5"
+    },
+    {
+      "type": "sampler2D",
+      "name": "depth_texture",
+      "hint_or_default": ": hint_depth_texture, repeat_disable, filter_nearest"
+    }
+  ],
+  "threejs_material_config": {
+    "transparent": true,
+    "depthWrite": false,
+    "blending": "THREE.AdditiveBlending",
+    "side": "THREE.FrontSide",
+    "requires_depth_pass": true,
+    "uniforms": [
+      "primary_color",
+      "secondary_color",
+      "emission",
+      "emission_mult",
+      "alpha_as_factor",
+      "grow_factor",
+      "streak_count",
+      "streak_twist",
+      "streak_exponent",
+      "streak_scroll",
+      "noise_texture",
+      "noise_scroll",
+      "noise_twist",
+      "spiral_noise_scale",
+      "edge_hardness",
+      "edge_position",
+      "proximity_fade",
+      "proximity_fade_distance",
+      "depth_texture"
+    ]
+  }
+}
